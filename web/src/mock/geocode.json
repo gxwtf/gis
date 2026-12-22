@@ -1,0 +1,86 @@
+[
+ {
+  "name": "北京",
+  "displayName": "北京市, 中国",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "type": "city"
+ },
+ {
+  "name": "上海",
+  "displayName": "上海市, 中国",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "type": "city"
+ },
+ {
+  "name": "广州",
+  "displayName": "广东省广州市, 中国",
+  "lat": 23.1291,
+  "lon": 113.2644,
+  "type": "city"
+ },
+ {
+  "name": "深圳",
+  "displayName": "广东省深圳市, 中国",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "type": "city"
+ },
+ {
+  "name": "成都",
+  "displayName": "四川省成都市, 中国",
+  "lat": 30.5728,
+  "lon": 104.0668,
+  "type": "city"
+ },
+ {
+  "name": "西安",
+  "displayName": "陕西省西安市, 中国",
+  "lat": 34.3416,
+  "lon": 108.9398,
+  "type": "city"
+ },
+ {
+  "name": "杭州",
+  "displayName": "浙江省杭州市, 中国",
+  "lat": 30.2741,
+  "lon": 120.1551,
+  "type": "city"
+ },
+ {
+  "name": "武汉",
+  "displayName": "湖北省武汉市, 中国",
+  "lat": 30.5928,
+  "lon": 114.3055,
+  "type": "city"
+ },
+ {
+  "name": "南京",
+  "displayName": "江苏省南京市, 中国",
+  "lat": 32.0603,
+  "lon": 118.7969,
+  "type": "city"
+ },
+ {
+  "name": "重庆",
+  "displayName": "重庆市, 中国",
+  "lat": 29.563,
+  "lon": 106.5516,
+  "type": "city"
+ },
+ {
+  "name": "珠江",
+  "displayName": "珠江, 广东省, 中国",
+  "lat": 22.5,
+  "lon": 113.5,
+  "type": "water"
+ },
+ {
+  "name": "泰山",
+  "displayName": "泰山, 山东省, 中国",
+  "lat": 36.2556,
+  "lon": 117.1015,
+  "type": "peak"
+ }
+]

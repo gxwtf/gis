@@ -1,0 +1,44 @@
+{
+  "city": "beijing",
+  "name": "北京市",
+  "adcode": "110000",
+  "generatedAt": "2026-11-12T13:59:29.793Z",
+  "layers": [
+    {
+      "id": "districts-population",
+      "features": 16,
+      "bytes": 102251,
+      "note": null
+    },
+    {
+      "id": "districts",
+      "features": 16,
+      "bytes": 103496,
+      "note": null
+    },
+    {
+      "id": "poi-hospitals",
+      "features": 300,
+      "bytes": 81344,
+      "note": null
+    },
+    {
+      "id": "poi-universities",
+      "features": 185,
+      "bytes": 54444,
+      "note": null
+    },
+    {
+      "id": "subway-lines",
+      "features": 3272,
+      "bytes": 1325569,
+      "note": null
+    },
+    {
+      "id": "subway-stations",
+      "features": 428,
+      "bytes": 81704,
+      "note": null
+    }
+  ]
+}

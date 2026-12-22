@@ -1,0 +1,21 @@
+[Unit]
+Description=Guangxue GIS API server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+Group=YOUR_USER
+WorkingDirectory=/path/to/gis/server
+ExecStart=/usr/bin/env node --env-file-if-exists=.env src/index.js
+Environment=NODE_ENV=production
+Environment=PORT=3030
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=gxgis
+
+[Install]
+WantedBy=multi-user.target

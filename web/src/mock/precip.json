@@ -1,0 +1,6 @@
+{
+  "template": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/IMERG_Precipitation_Rate/default/default/GoogleMapsCompatible_Level6/{z}/{y}/{x}.png",
+  "maxLevel": 6,
+  "attribution": "NASA GIBS / GPM IMERG",
+  "note": "全球降水强度（约 3 小时延迟）"
+}

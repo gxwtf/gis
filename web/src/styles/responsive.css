@@ -1,0 +1,224 @@
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1180px) {
+  .coord-wrap {
+    display: none;
+  }
+  .search-wrap {
+    flex: 0 1 300px;
+  }
+}
+
+@media (max-width: 980px) {
+  .brand-txt span {
+    display: none;
+  }
+  .brand {
+    padding: 7px 12px;
+  }
+  .weather-panel {
+    width: 344px;
+  }
+}
+
+/* 窄屏：面板变底部抽屉 */
+@media (max-width: 880px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: calc(var(--sat) + 8px) 10px 8px;
+  }
+
+  .brand {
+    height: 42px;
+    flex: 0 0 auto;
+  }
+
+  .brand-txt strong {
+    font-size: 14px;
+  }
+
+  .top-actions {
+    margin-left: auto;
+  }
+
+  .act {
+    height: 38px;
+    width: 38px;
+    padding: 0;
+  }
+
+  .act span {
+    display: none;
+  }
+
+  .search-wrap {
+    order: 10;
+    flex: 1 1 100%;
+    height: 40px;
+    max-width: none;
+  }
+
+  .citybar {
+    top: calc(var(--sat) + 108px);
+    left: 10px;
+    right: 10px;
+    max-width: none;
+  }
+
+  .layer-panel {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: calc(var(--sab) + 36px);
+    width: auto;
+    max-height: 68vh;
+    padding: 0 15px 16px;
+    border-radius: 18px;
+    transform: translateY(calc(100% + 40px));
+    transition: transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.2s;
+    opacity: 0;
+  }
+
+  .layer-panel.open {
+    opacity: 1;
+    transform: none;
+  }
+
+  .weather-panel {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: auto;
+    max-height: 66vh;
+    padding: 0 15px calc(var(--sab) + 18px);
+    border-radius: 20px 20px 0 0;
+    animation: slideUp 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+    box-shadow: 0 -18px 50px rgba(0, 0, 0, 0.55);
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(60px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .wp-head {
+    padding-right: 2px;
+  }
+
+  .cur-temp b {
+    font-size: 40px;
+  }
+
+  .radar-bar {
+    bottom: calc(var(--sab) + 34px);
+    width: calc(100% - 16px);
+    padding: 8px 10px;
+    gap: 9px;
+  }
+
+  .statusbar {
+    gap: 10px;
+    font-size: 10px;
+    padding: 0 10px var(--sab);
+  }
+
+  .sb-item.hint,
+  .sb-item.attr {
+    display: none;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .toast {
+    top: calc(var(--sat) + 160px);
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-txt strong {
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+
+  .metric {
+    padding: 8px 6px;
+  }
+
+  .metric b {
+    font-size: 11.5px;
+  }
+
+  .daily li {
+    grid-template-columns: 66px 22px 1fr 30px 58px;
+    font-size: 12px;
+    padding: 8px 9px;
+  }
+
+  .cur {
+    gap: 8px;
+  }
+
+  .cur-meta {
+    font-size: 10.5px;
+  }
+}
+
+/* 横屏矮屏：面板更紧凑 */
+@media (max-height: 560px) and (min-width: 881px) {
+  .weather-panel {
+    bottom: 84px;
+  }
+  .layer-panel {
+    max-height: calc(100vh - 150px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .map-legend {
+    width: 152px;
+    right: 8px;
+    bottom: calc(var(--sab) + 34px);
+    padding: 7px 8px 8px;
+    gap: 7px;
+  }
+
+  .map-legend.raised {
+    bottom: calc(var(--sab) + 128px);
+  }
+
+  .ml-note {
+    font-size: 8.5px;
+  }
+}
+
+/* 窄屏：下拉不超过半屏，且与城市栏之间留出安全间距 */
+@media (max-width: 880px) {
+  .search-drop {
+    max-height: min(38vh, 300px);
+  }
+  .citybar {
+    top: calc(var(--sat) + 116px);
+    padding-bottom: 8px;
+  }
+  .chip {
+    min-height: 32px;
+    padding: 6px 13px;
+  }
+}

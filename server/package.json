@@ -1,0 +1,20 @@
+{
+  "name": "gx-gis-server",
+  "version": "1.7.0",
+  "private": true,
+  "type": "module",
+  "description": "广学 GIS 天气/地理数据代理 API",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "build:geo": "node scripts/build-geoindex.mjs",
+    "fetch:city": "node scripts/fetch-city-data.mjs"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^4.22.3"
+  }
+}

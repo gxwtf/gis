@@ -1,0 +1,16 @@
+{
+  "source": "GMT earth_relief_01m_g (SRTM15+ v2.7, 1 arc-minute)",
+  "license": "GMT remote data; SRTM15+ (Tozer et al., 2019)",
+  "width": 21601,
+  "height": 10801,
+  "west": -180.0,
+  "east": 180.0,
+  "north": 90.0,
+  "south": -90.0,
+  "stepDeg": 0.016666666666666666,
+  "row0": "north",
+  "dtype": "int16-le",
+  "elevationScale": 0.5,
+  "bytes": 466624802,
+  "builtAt": "2026-12-18T10:48:30Z"
+}

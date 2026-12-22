@@ -1,0 +1,36 @@
+# 依赖与包管理器缓存
+node_modules/
+.pnpm-store/
+
+# 构建产物与本地检查目录
+dist/
+dist.old/
+.build-tmp/
+.build-check/
+*.tsbuildinfo
+
+# 本地备份与日志
+backups/
+*.bak
+*.bak-*
+*.log
+
+# 环境变量与密钥（.env.example 保留）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 机器特异性部署配置（由 gxgis.service.example 按环境生成）
+server/gxgis.service
+
+# 体积过大的本地数据（用 scripts/fetch-dem.py 重新生成）
+server/src/data/dem/*.bin
+*.jp2
+
+# Python / 系统杂项
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

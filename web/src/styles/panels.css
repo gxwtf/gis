@@ -1,0 +1,1350 @@
+/* ==========================================================================
+   天气面板 / 雷达时间轴 / 状态条 / 提示
+   ========================================================================== */
+
+/* ---------- 天气面板 ---------- */
+.weather-panel {
+  position: absolute;
+  top: calc(var(--sat) + 68px);
+  right: 12px;
+  bottom: calc(var(--sab) + 92px);
+  z-index: 35;
+  width: 376px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 15px 16px;
+  animation: slideInR 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+@keyframes slideInR {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.wp-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0 10px;
+  margin-bottom: 2px;
+  background: linear-gradient(to bottom, rgba(10, 20, 33, 0.99) 62%, rgba(10, 20, 33, 0.72));
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.wp-title h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.wp-coord {
+  display: block;
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.wp-body {
+  transition: opacity 0.2s;
+}
+
+.wp-body.dim {
+  opacity: 0.55;
+}
+
+.cur {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0 14px;
+}
+
+.cur-icon {
+  color: #bfe8ff;
+  display: flex;
+  filter: drop-shadow(0 0 14px rgba(90, 200, 255, 0.35));
+}
+
+.cur-temp {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.cur-temp b {
+  font-size: 46px;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.cur-temp span {
+  font-size: 15px;
+  margin-top: 6px;
+  color: var(--sub);
+}
+
+.cur-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-left: auto;
+  text-align: right;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+
+.cur-meta strong {
+  font-size: 14px;
+  color: var(--txt);
+  font-weight: 500;
+}
+
+.cur-range {
+  color: var(--dim);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.metric {
+  background: rgba(7, 14, 24, 0.72);
+  padding: 9px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-height: 52px;
+}
+
+.metric span {
+  font-size: 10px;
+  color: var(--dim);
+  letter-spacing: 0.04em;
+}
+
+.metric b {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #e4f1fb;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wind-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.wind-val svg {
+  color: #8fd8ff;
+  flex: 0 0 auto;
+}
+
+.wp-sec {
+  margin-top: 16px;
+}
+
+.wp-sec h3 {
+  margin: 0 0 8px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--dim);
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0));
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 2px;
+}
+
+.cx-label {
+  font-size: 9.5px;
+  font-weight: 600;
+  fill: #ffc97a;
+}
+
+.cx-label.min {
+  fill: #8fd8ff;
+}
+
+.cx-time {
+  font-size: 8.5px;
+  fill: #6b8ba3;
+}
+
+.cx-legend {
+  font-size: 9px;
+  fill: #ffb454;
+}
+
+.cx-legend.rain {
+  fill: #6cb9ff;
+}
+
+.chart-empty {
+  padding: 20px 0;
+  text-align: center;
+  color: var(--dim);
+  font-size: 12px;
+}
+
+.daily {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(7, 14, 24, 0.55);
+}
+
+.daily li {
+  display: grid;
+  grid-template-columns: 72px 24px 1fr 34px 62px;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 11px;
+  font-size: 12.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.daily li:last-child {
+  border-bottom: 0;
+}
+
+.d-day {
+  color: var(--sub);
+  font-size: 12px;
+}
+
+.d-ico {
+  color: #a9d8f2;
+  display: flex;
+}
+
+.d-txt {
+  color: #cfe3f2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.d-pop {
+  color: #6cb9ff;
+  font-size: 11px;
+  text-align: right;
+}
+
+.d-range {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.d-range b {
+  color: #ffd08a;
+  font-weight: 600;
+}
+
+.d-range i {
+  color: var(--dim);
+  font-style: normal;
+}
+
+.air {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(7, 14, 24, 0.55);
+}
+
+.air-badge {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(80, 200, 120, 0.16);
+  border: 1px solid rgba(120, 220, 150, 0.35);
+  color: #a8f0c0;
+}
+
+.air-badge b {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.air-badge span {
+  font-size: 8.5px;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+}
+
+.aqi-1 {
+  background: rgba(80, 200, 120, 0.16);
+  border-color: rgba(120, 220, 150, 0.35);
+  color: #a8f0c0;
+}
+
+.aqi-2 {
+  background: rgba(220, 200, 70, 0.14);
+  border-color: rgba(230, 210, 90, 0.35);
+  color: #f0e79a;
+}
+
+.aqi-3 {
+  background: rgba(230, 140, 60, 0.16);
+  border-color: rgba(240, 160, 80, 0.35);
+  color: #ffcda0;
+}
+
+.aqi-4 {
+  background: rgba(225, 80, 80, 0.16);
+  border-color: rgba(240, 110, 110, 0.35);
+  color: #ffb3b3;
+}
+
+.aqi-5 {
+  background: rgba(170, 90, 200, 0.18);
+  border-color: rgba(190, 120, 220, 0.35);
+  color: #e0bcf5;
+}
+
+.aqi-na {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--line);
+  color: var(--sub);
+}
+
+.air-level {
+  font-size: 13px;
+  color: #dfeefb;
+  min-width: 30px;
+}
+
+.air-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 10px;
+  margin-left: auto;
+  font-size: 10.5px;
+  color: var(--dim);
+}
+
+.air-grid b {
+  color: #cfe6f7;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.wp-foot {
+  margin-top: 14px;
+  font-size: 9.5px;
+  color: #4f6e85;
+  line-height: 1.5;
+}
+
+.muted {
+  font-size: 12px;
+  color: var(--dim);
+  margin: 0;
+}
+
+.wp-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 12px;
+  text-align: center;
+}
+
+.wp-error-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 122, 122, 0.4);
+  background: rgba(255, 122, 122, 0.12);
+  color: var(--err);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wp-error p {
+  margin: 0;
+  font-size: 12.5px;
+  color: #ffd3d3;
+  line-height: 1.6;
+}
+
+.retry {
+  padding: 8px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(53, 195, 255, 0.5);
+  background: rgba(53, 195, 255, 0.16);
+  color: #cdf0ff;
+  font-size: 12.5px;
+}
+
+.retry.small {
+  padding: 5px 13px;
+  font-size: 12px;
+}
+
+/* 骨架屏 */
+.skeleton {
+  padding-top: 8px;
+}
+
+.sk {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+
+.sk::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.sk-row.big {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.sk-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.sk-h1 {
+  width: 74px;
+  height: 38px;
+  flex: 0 0 auto;
+}
+
+.sk-line {
+  height: 12px;
+  margin: 8px 0;
+  flex: 1;
+}
+
+.sk-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.sk-cell {
+  height: 50px;
+}
+
+.sk-chart {
+  height: 140px;
+  margin-bottom: 12px;
+}
+
+/* ---------- 雷达时间轴 ---------- */
+.radar-bar {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--sab) + 40px);
+  transform: translateX(-50%);
+  z-index: 26;
+  width: min(720px, calc(100% - 24px));
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  animation: riseIn 0.26s ease;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.play {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(53, 195, 255, 0.5);
+  background: rgba(53, 195, 255, 0.16);
+  color: #d3f2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play:disabled {
+  opacity: 0.4;
+}
+
+.radar-mid {
+  flex: 1;
+  min-width: 0;
+}
+
+.radar-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+
+.rb-title {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+}
+
+.rb-badge {
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 10px;
+  background: rgba(53, 195, 255, 0.18);
+  border: 1px solid rgba(53, 195, 255, 0.4);
+  color: #a9e4ff;
+}
+
+.rb-badge.forecast {
+  background: rgba(255, 180, 84, 0.16);
+  border-color: rgba(255, 180, 84, 0.45);
+  color: #ffd08a;
+}
+
+.rb-time {
+  font-size: 14px;
+  font-weight: 600;
+  color: #eaf6ff;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.rb-count {
+  margin-left: auto;
+  font-size: 10.5px;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.rb-close {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--sub);
+  font-size: 15px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rb-note {
+  font-size: 11px;
+  color: var(--sub);
+}
+
+.rb-note.err {
+  color: var(--err);
+}
+
+.slider-wrap {
+  margin-top: 5px;
+  position: relative;
+}
+
+.slider-wrap input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+  margin: 0;
+}
+
+.slider-wrap input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #dcf5ff;
+  border: 2px solid #35c3ff;
+  box-shadow: 0 0 10px rgba(53, 195, 255, 0.8);
+  cursor: pointer;
+}
+
+.slider-wrap input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #dcf5ff;
+  border: 2px solid #35c3ff;
+  cursor: pointer;
+}
+
+.slider-ticks {
+  display: flex;
+  gap: 2px;
+  margin-top: 4px;
+}
+
+.slider-ticks i {
+  flex: 1;
+  height: 2px;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.slider-ticks i.done {
+  background: rgba(53, 195, 255, 0.75);
+}
+
+.slider-ticks i.fc {
+  background: rgba(255, 180, 84, 0.28);
+}
+
+.slider-ticks i.fc.done {
+  background: rgba(255, 180, 84, 0.85);
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9.5px;
+  color: var(--dim);
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.radar-empty {
+  padding: 6px 0 4px;
+  font-size: 11.5px;
+  color: var(--dim);
+}
+
+/* ---------- 状态条 ---------- */
+.statusbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  height: calc(30px + var(--sab));
+  padding: 0 12px var(--sab);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(to top, rgba(3, 7, 13, 0.94), rgba(3, 7, 13, 0));
+  color: rgba(180, 210, 232, 0.78);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.sb-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sb-item.attr {
+  margin-left: auto;
+  color: rgba(150, 180, 202, 0.5);
+  font-size: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sb-item.hint {
+  color: rgba(120, 200, 255, 0.55);
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #35c3ff;
+  box-shadow: 0 0 8px #35c3ff;
+}
+
+/* ---------- 提示 / 加载 ---------- */
+.toast {
+  position: absolute;
+  top: calc(var(--sat) + 122px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 70;
+  padding: 9px 18px;
+  border-radius: 10px;
+  background: rgba(8, 16, 26, 0.94);
+  border: 1px solid var(--line-strong);
+  color: #e2f1fb;
+  font-size: 12.5px;
+  box-shadow: var(--shadow);
+  animation: fadeIn 0.2s ease;
+  max-width: min(88vw, 480px);
+  text-align: center;
+}
+
+.toast.err {
+  border-color: rgba(255, 122, 122, 0.45);
+  color: #ffd6d6;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -6px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.loading-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: rgba(8, 16, 26, 0.86);
+  border: 1px solid var(--line);
+  color: #b9d6e8;
+  font-size: 12.5px;
+}
+
+.spin {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(120, 200, 255, 0.2);
+  border-top-color: #35c3ff;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- 雷达：实况/预报图例 ---------- */
+.rb-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9.5px;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.rb-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  margin-left: 3px;
+}
+
+.rb-legend i.past {
+  background: rgba(53, 195, 255, 0.75);
+}
+
+.rb-legend i.fc {
+  background: rgba(255, 180, 84, 0.9);
+}
+
+/* ---------- 渲染较慢提示（右下角小字，6s 兜底后出现） ---------- */
+.slow-hint {
+  position: absolute;
+  right: 12px;
+  bottom: calc(38px + var(--sab));
+  z-index: 45;
+  max-width: min(72vw, 320px);
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: rgba(8, 16, 26, 0.82);
+  border: 1px solid var(--line);
+  color: #ffd08a;
+  font-size: 10.5px;
+  line-height: 1.5;
+  text-align: right;
+  box-shadow: var(--shadow);
+  animation: fadeIn 0.25s ease;
+}
+
+/* ---------- 整页错误页（WebGL / 引擎初始化失败） ---------- */
+.fatal {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(24px + var(--sat)) 20px calc(24px + var(--sab));
+  background: radial-gradient(circle at 50% 38%, #0d2440 0%, #05080f 68%);
+  color: var(--txt);
+  overflow-y: auto;
+}
+
+.fatal-card {
+  width: min(100%, 460px);
+  padding: 26px 22px 20px;
+  border-radius: 16px;
+  background: rgba(11, 21, 34, 0.9);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.fatal-ico {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.fatal h1 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #eaf5ff;
+}
+
+.fatal-msg {
+  margin: 0 0 18px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #b9d2e4;
+}
+
+.fatal-btn {
+  display: inline-block;
+  padding: 9px 30px;
+  border-radius: 10px;
+  border: 1px solid rgba(53, 195, 255, 0.55);
+  background: rgba(53, 195, 255, 0.18);
+  color: #d8f3ff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.fatal-btn:active {
+  background: rgba(53, 195, 255, 0.3);
+}
+
+.fatal-tip {
+  margin: 14px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--dim);
+}
+
+.fatal-detail {
+  margin-top: 14px;
+  text-align: left;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+.fatal-detail summary {
+  font-size: 11px;
+  color: var(--dim);
+  cursor: pointer;
+  outline: none;
+}
+
+.fatal-detail pre {
+  margin: 8px 0 0;
+  max-height: 34vh;
+  overflow: auto;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--line);
+  color: #9fc0d6;
+  font-size: 10.5px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- 图层图例（右下角；雷达 / 降水强度） ---------- */
+.map-legend {
+  position: absolute;
+  right: 12px;
+  bottom: calc(var(--sab) + 38px);
+  z-index: 27;
+  width: 176px;
+  padding: 8px 10px 9px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  pointer-events: none; /* 不挡地球拖拽 */
+  animation: fadeIn 0.22s ease;
+}
+
+/* 雷达时间轴展开时上移，避免被时间轴压住 */
+.map-legend.raised {
+  bottom: calc(var(--sab) + 140px);
+}
+
+.ml-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ml-head {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--txt);
+  letter-spacing: 0.01em;
+}
+
+.ml-head em {
+  margin-left: auto;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 9px;
+  color: var(--dim);
+}
+
+.ml-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  flex: 0 0 auto;
+}
+
+.ml-dot.radar {
+  background: #35c3ff;
+  box-shadow: 0 0 6px rgba(53, 195, 255, 0.6);
+}
+
+.ml-dot.precip {
+  background: #7bd100;
+  box-shadow: 0 0 6px rgba(123, 209, 0, 0.55);
+}
+
+/* 色条：雷达用经典回波配色（弱→强） */
+.ml-bar {
+  height: 7px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ml-bar.radar {
+  background: linear-gradient(
+    90deg,
+    #4aa8ff 0%,
+    #00c8ff 14%,
+    #00e676 30%,
+    #c6ff00 44%,
+    #ffe000 56%,
+    #ff9800 68%,
+    #ff3d00 82%,
+    #d500f9 100%
+  );
+}
+
+/* 色条：GIBS IMERG 雨强配色（0.1 → ≥53 mm/hr，取自官方图例） */
+.ml-bar.precip {
+  background: linear-gradient(
+    90deg,
+    #00714b 0%,
+    #008c32 11%,
+    #00a209 22%,
+    #2db800 32%,
+    #7bd100 40%,
+    #efed00 50%,
+    #ff980f 60%,
+    #ff4d2d 70%,
+    #fa0000 79%,
+    #b50000 88%,
+    #710000 95%,
+    #300000 100%
+  );
+}
+
+.ml-ticks {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.5px;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.ml-unit {
+  margin-top: -2px;
+  font-size: 8.5px;
+  color: var(--dim);
+  text-align: right;
+}
+
+.ml-note {
+  margin: 1px 0 0;
+  font-size: 9px;
+  line-height: 1.45;
+  color: rgba(170, 200, 220, 0.72);
+}
+
+/* ---------- 契约 v1.3：多图层图例 ---------- */
+/* 未给色阶时（只有 attribution）的占位色条 */
+.ml-bar.scale {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.32));
+}
+
+.ml-dot.custom {
+  box-shadow: 0 0 6px rgba(150, 210, 240, 0.45);
+}
+
+/* 精确刻度：按 domain 百分比定位，避免等距刻度与色标对不上 */
+.ml-ticks.abs {
+  position: relative;
+  height: 11px;
+  display: block;
+}
+
+.ml-ticks.abs span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.ml-ticks.abs span:first-child {
+  transform: translateX(0);
+}
+
+.ml-ticks.abs span:last-child {
+  transform: translateX(-100%);
+}
+
+/* 超出 3 个时的折叠按钮 */
+.ml-more {
+  align-self: flex-start;
+  pointer-events: auto;
+  padding: 2px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.06);
+  color: #b9d6e8;
+  font-size: 9.5px;
+  line-height: 1.5;
+}
+
+/* ---------- v1.6 选中位置命名 / 收藏 ---------- */
+/* 标题区：长地名/长地址允许换行完整显示（不再以省略号截断） */
+.wp-title {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.wp-title .wp-name {
+  display: block;
+  min-height: 21px;
+  line-height: 1.35;
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* 次级归属：长地址完整换行；空用 nbsp，保留最小占位避免加载时抖动 */
+.wp-title .wp-sub {
+  display: block;
+  min-height: 15px;
+  line-height: 1.45;
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: rgba(160, 196, 216, 0.85);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* 外文原文：中文译名下方的小字，保留可追溯性 */
+.wp-title .wp-orig {
+  display: block;
+  margin-top: 2px;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: rgba(140, 170, 192, 0.7);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* ---------- 长期平均气候（1991–2020 气候态） ---------- */
+.climate-sum {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.climate-sum span {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(7, 14, 24, 0.55);
+  font-size: 10px;
+  color: var(--dim);
+  letter-spacing: 0.04em;
+}
+
+.climate-sum b {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e4f1fb;
+  font-variant-numeric: tabular-nums;
+}
+
+.climate-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.climate-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  background: rgba(7, 14, 24, 0.45);
+  font-variant-numeric: tabular-nums;
+}
+
+.climate-cell span {
+  font-size: 9.5px;
+  color: var(--dim);
+}
+
+.climate-cell b {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffc97a;
+}
+
+.climate-cell i {
+  font-style: normal;
+  font-size: 10px;
+  color: #8fd8ff;
+}
+
+.climate-note {
+  margin: 7px 0 0;
+  font-size: 9px;
+  line-height: 1.5;
+  color: rgba(150, 180, 202, 0.65);
+}
+
+.wp-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.wp-star {
+  height: 26px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--sub);
+  font-size: 11.5px;
+  white-space: nowrap;
+  transition: all 0.16s;
+}
+
+.wp-star:hover {
+  color: #ffe6a3;
+  border-color: rgba(255, 209, 102, 0.45);
+}
+
+.wp-star.on {
+  color: #ffe6a3;
+  border-color: rgba(255, 209, 102, 0.55);
+  background: rgba(255, 209, 102, 0.14);
+}
+
+.wp-star-form {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 8px;
+  margin: 0 0 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 209, 102, 0.28);
+  background: rgba(255, 209, 102, 0.07);
+}
+
+.wp-star-form input {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: rgba(3, 9, 16, 0.65);
+  color: var(--txt);
+  font-size: 12.5px;
+  outline: none;
+}
+
+.wp-star-form input:focus {
+  border-color: rgba(255, 209, 102, 0.55);
+}
+
+.wp-star-form button {
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--sub);
+}
+
+.wp-star-form .wp-star-save {
+  border-color: rgba(255, 209, 102, 0.5);
+  background: rgba(255, 209, 102, 0.18);
+  color: #ffe9b8;
+}
+
+/* 点选城市点图层（地铁站/医院/高校）的小气泡：跟随点击位置 */
+.point-tip {
+  position: fixed;
+  z-index: 72;
+  transform: translate(-50%, calc(-100% - 12px));
+  padding: 6px 11px;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  max-width: 180px;
+  pointer-events: none;
+  animation: fadeIn 0.16s ease;
+}
+
+.point-tip::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  transform: rotate(45deg);
+  background: rgba(8, 16, 26, 0.94);
+  border-right: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.point-tip strong {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e2f1fb;
+  line-height: 1.35;
+}
+
+.point-tip span {
+  font-size: 10px;
+  color: rgba(150, 182, 204, 0.9);
+  line-height: 1.35;
+}

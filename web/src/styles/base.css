@@ -1,0 +1,931 @@
+/* ==========================================================================
+   广学 GIS · 基础布局 / 顶栏 / 图层面板（手写 CSS，无 UI 框架）
+   ========================================================================== */
+
+:root {
+  --bg: #05080f;
+  --glass: rgba(11, 21, 34, 0.64);
+  --glass-strong: rgba(9, 17, 28, 0.94);
+  --line: rgba(140, 200, 255, 0.16);
+  --line-strong: rgba(140, 200, 255, 0.3);
+  --txt: #e8f2fa;
+  --sub: #90b3cc;
+  --dim: #6b8ba3;
+  --accent: #35c3ff;
+  --accent-soft: rgba(53, 195, 255, 0.16);
+  --warm: #ffb454;
+  --err: #ff7a7a;
+  --radius: 14px;
+  --shadow: 0 10px 34px rgba(0, 0, 0, 0.42);
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--txt);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+
+input {
+  font-family: inherit;
+}
+
+.app {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* ---------- 地球舞台 ---------- */
+.stage {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, #0a1626 0%, #04070d 70%);
+}
+
+.stage .cesium-viewer,
+.stage .cesium-viewer-cesiumWidgetContainer,
+.stage .cesium-widget,
+.stage .cesium-widget canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.stage .cesium-viewer-bottom,
+.stage .cesium-widget-credits {
+  display: none !important;
+}
+
+/* ---------- 玻璃 ---------- */
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+}
+
+/* ---------- 顶部栏 ---------- */
+.topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(var(--sat) + 10px) 12px 10px;
+  pointer-events: none;
+}
+
+.topbar > * {
+  pointer-events: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 13px 7px 10px;
+  height: 46px;
+  flex: 0 0 auto;
+}
+
+.brand-txt {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-txt strong {
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  background: linear-gradient(100deg, #ffffff, #9fdcff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-txt span {
+  font-size: 10.5px;
+  color: var(--dim);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* 搜索 */
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 10px;
+  flex: 0 1 330px;
+  min-width: 150px;
+  color: var(--sub);
+}
+
+.search-wrap .ico {
+  flex: 0 0 auto;
+  opacity: 0.8;
+}
+
+.search-wrap input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  color: var(--txt);
+  font-size: 13.5px;
+}
+
+.search-wrap input::placeholder,
+.coord-wrap input::placeholder,
+.pl-coord input::placeholder {
+  color: var(--dim);
+}
+
+.clear-btn {
+  background: none;
+  border: 0;
+  color: var(--dim);
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+.search-drop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: var(--glass-strong);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden auto;
+  max-height: min(46vh, 380px);
+  -webkit-overflow-scrolling: touch;
+}
+
+.drop-note {
+  padding: 12px 14px;
+  font-size: 12.5px;
+  color: var(--sub);
+}
+
+.drop-note.err {
+  color: var(--err);
+}
+
+.drop-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name coord" "sub sub";
+  gap: 2px 10px;
+  width: 100%;
+  text-align: left;
+  padding: 9px 13px;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--txt);
+}
+
+.drop-item:active,
+.drop-item:hover {
+  background: var(--accent-soft);
+}
+
+.di-name {
+  grid-area: name;
+  font-size: 13.5px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.di-tr {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 3px;
+  border-radius: 4px;
+  border: 1px solid rgba(143, 216, 255, 0.35);
+  color: #8fd8ff;
+  font-style: normal;
+  font-size: 9px;
+  line-height: 14px;
+  vertical-align: 1px;
+}
+
+.di-sub {
+  grid-area: sub;
+  font-size: 11.5px;
+  color: var(--dim);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.di-coord {
+  grid-area: coord;
+  font-size: 10.5px;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 经纬度 */
+.coord-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 6px 0 11px;
+  flex: 0 0 auto;
+  width: 196px;
+}
+
+.coord-wrap input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  color: var(--txt);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mini-btn {
+  flex: 0 0 auto;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: rgba(53, 195, 255, 0.12);
+  color: #b9e9ff;
+  font-size: 12px;
+}
+
+.coord-err {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(70, 12, 12, 0.9);
+  border: 1px solid rgba(255, 120, 120, 0.35);
+  color: #ffc9c9;
+  font-size: 11.5px;
+}
+
+/* 右侧按钮 */
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.act {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 13px;
+  border-radius: 11px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  color: #d5e7f5;
+  font-size: 13px;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+}
+
+.act:hover {
+  border-color: var(--line-strong);
+  color: #fff;
+}
+
+.act.on {
+  background: rgba(20, 62, 92, 0.72);
+  border-color: rgba(53, 195, 255, 0.55);
+  color: #a9e6ff;
+}
+
+.act.icon-only {
+  width: 40px;
+  padding: 0;
+}
+
+.act svg {
+  flex: 0 0 auto;
+}
+
+/* ---------- 城市快捷栏 ---------- */
+.citybar {
+  position: absolute;
+  top: calc(var(--sat) + 68px);
+  left: 12px;
+  z-index: 20;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 2px 2px 4px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  pointer-events: auto;
+  max-width: calc(100vw - 24px);
+}
+
+.citybar::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex: 0 0 auto;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: rgba(10, 19, 31, 0.6);
+  color: #c2dcef;
+  font-size: 12.5px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: all 0.16s;
+}
+
+.chip:hover {
+  border-color: var(--line-strong);
+  color: #fff;
+}
+
+.chip.on {
+  background: rgba(53, 195, 255, 0.2);
+  border-color: rgba(53, 195, 255, 0.6);
+  color: #d8f4ff;
+}
+
+/* ---------- 图层面板 ---------- */
+.layer-panel {
+  position: absolute;
+  top: calc(var(--sat) + 68px);
+  right: 12px;
+  z-index: 40;
+  width: 292px;
+  max-height: calc(100vh - var(--sat) - 190px);
+  overflow-y: auto;
+  padding: 4px 14px 14px;
+  opacity: 0;
+  transform: translateX(calc(100% + 30px));
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.22s;
+  -webkit-overflow-scrolling: touch;
+}
+
+.layer-panel.open {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.panel-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0 8px;
+  background: linear-gradient(to bottom, rgba(10, 20, 33, 0.98), rgba(10, 20, 33, 0.82));
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.close {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--sub);
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close:hover {
+  color: #fff;
+  border-color: var(--line-strong);
+}
+
+.pl-group {
+  margin-top: 14px;
+}
+
+.pl-label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--dim);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.seg {
+  display: flex;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+}
+
+.seg-item {
+  flex: 1;
+  padding: 7px 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sub);
+  font-size: 12.5px;
+  transition: all 0.16s;
+  white-space: nowrap;
+}
+
+.seg-item.on {
+  background: rgba(53, 195, 255, 0.18);
+  color: #cdf1ff;
+  box-shadow: inset 0 0 0 1px rgba(53, 195, 255, 0.4);
+}
+
+/* v1.5：超过 3 个底图时换行，两列排布 */
+.seg.wrap {
+  flex-wrap: wrap;
+}
+
+.seg.wrap .seg-item {
+  flex: 1 1 calc(50% - 2px);
+}
+
+/* 三维开关不可用（未配置 Ion token）：降低存在感，但保留文案 */
+.toggle-row.off .tr-txt strong {
+  color: var(--sub);
+}
+
+.toggle-row.off .switch {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.toggle-row:last-child {
+  border-bottom: 0;
+}
+
+.tr-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tr-txt strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tr-txt span {
+  font-size: 10.5px;
+  color: var(--dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.switch {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.07);
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.switch i {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #93b2c8;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.switch.on {
+  background: rgba(53, 195, 255, 0.28);
+  border-color: rgba(53, 195, 255, 0.6);
+}
+
+.switch.on i {
+  transform: translateX(18px);
+  background: #dcf6ff;
+}
+
+.pl-coord {
+  display: flex;
+  gap: 6px;
+}
+
+.pl-coord input {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: rgba(3, 9, 16, 0.6);
+  color: var(--txt);
+  font-size: 12.5px;
+  outline: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-coord input:focus {
+  border-color: rgba(53, 195, 255, 0.55);
+}
+
+.pl-coord button {
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 9px;
+  border: 1px solid rgba(53, 195, 255, 0.45);
+  background: rgba(53, 195, 255, 0.16);
+  color: #c8efff;
+  font-size: 12.5px;
+}
+
+.pl-err {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--err);
+}
+
+/* ---------- 图层目录（契约 v1.3）：说明 / 来源 / 请求中 ---------- */
+.toggle-row .tr-meta {
+  font-style: normal;
+  font-size: 9.5px;
+  color: rgba(140, 172, 194, 0.75);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 请求中：开关变成 spinner，禁止再点（禁止假开启） */
+.switch.busy {
+  cursor: progress;
+  opacity: 0.9;
+}
+
+.switch.busy i {
+  visibility: hidden;
+}
+
+.spin.sm {
+  width: 13px;
+  height: 13px;
+  margin: 0 auto;
+  border-width: 2px;
+}
+
+.pl-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0 4px;
+  font-size: 11px;
+  color: var(--dim);
+}
+
+.pl-empty {
+  padding: 8px 0 4px;
+  font-size: 11px;
+  color: var(--dim);
+}
+
+.pl-fallback {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 0 4px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #ffd6d6;
+}
+
+.pl-fallback button {
+  flex: 0 0 auto;
+  padding: 4px 9px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 122, 122, 0.45);
+  background: rgba(255, 90, 90, 0.12);
+  color: #ffd6d6;
+  font-size: 11px;
+}
+
+/* ---------- 搜索下拉与快捷栏的防误触 ---------- */
+/* 下拉一展开就把城市快捷栏收起（不是变透明留个洞，而是彻底让位），
+   否则固定定位的快捷栏正好落在外层是下拉条的区域，点击会串到搜索结果上。 */
+.app:has(.search-drop) .citybar {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.citybar {
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+/* 快捷胶囊本身：加大触控靶、去掉双击缩放延迟 */
+.chip {
+  touch-action: manipulation;
+  min-height: 30px;
+}
+
+/* ---------- v1.6 我的标记（图层面板内） ---------- */
+.pl-label-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.pl-label-row > span:first-child {
+  flex: 1;
+}
+
+.pl-label-count {
+  font-size: 10px;
+  letter-spacing: 0;
+  color: rgba(140, 172, 194, 0.7);
+  font-variant-numeric: tabular-nums;
+}
+
+.switch.sm {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  padding: 2px;
+}
+
+.switch.sm i {
+  width: 14px;
+  height: 14px;
+}
+
+.switch.sm.on i {
+  transform: translateX(16px);
+}
+
+.mk-list {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  max-height: 190px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  transition: opacity 0.2s;
+}
+
+.mk-list.dim {
+  opacity: 0.45;
+}
+
+.mk-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mk-row:last-child {
+  border-bottom: 0;
+}
+
+.mk-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+}
+
+.mk-txt strong {
+  font-size: 12.5px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mk-txt span {
+  font-size: 10px;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.mk-btns {
+  display: flex;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+.mk-btns button {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: rgba(53, 195, 255, 0.1);
+  color: #b9e6ff;
+  font-size: 11px;
+}
+
+.mk-btns button.del {
+  background: transparent;
+  color: rgba(255, 150, 150, 0.9);
+  border-color: rgba(255, 120, 120, 0.28);
+}
+
+.mk-export {
+  width: 100%;
+  height: 32px;
+  margin-top: 4px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--sub);
+  font-size: 12px;
+}
+
+.mk-export:disabled {
+  opacity: 0.45;
+}
+
+/* ---------- v1.7 气象场渲染模式：四档小分段 + 自动开关 + 栅格徽标 ---------- */
+.fm-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.fm-title {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+}
+
+.seg.seg-sm {
+  flex: 1 1 132px;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 2px;
+  border-radius: 9px;
+}
+
+.seg.seg-sm .seg-item {
+  flex: 1 1 auto;
+  min-width: 40px;
+  padding: 4px 6px;
+  border-radius: 7px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+/* 「自动」小开关：胶囊形，和上面的分段控件同一视觉语言 */
+.fm-auto {
+  flex: 0 0 auto;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--dim);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  transition: all 0.16s;
+}
+
+.fm-auto.on {
+  border-color: rgba(53, 195, 255, 0.45);
+  background: rgba(53, 195, 255, 0.16);
+  color: #cdf1ff;
+}
+
+.fm-note {
+  margin: 0 0 4px;
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  color: rgba(140, 172, 194, 0.7);
+}
+
+/* 图层行标题右侧的栅格徽标 */
+.tr-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.badge-raster {
+  padding: 1px 6px;
+  border-radius: 6px;
+  border: 1px solid rgba(140, 172, 194, 0.32);
+  background: rgba(140, 172, 194, 0.12);
+  color: rgba(190, 212, 228, 0.9);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.badge-raster:active {
+  background: rgba(140, 172, 194, 0.24);
+}
+
+.tr-txt .tr-note {
+  font-style: normal;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: rgba(190, 212, 228, 0.85);
+}
+
+/* 城市图层：名称右侧的要素数徽标 */
+.badge-count {
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(140, 172, 194, 0.28);
+  background: rgba(140, 172, 194, 0.1);
+  color: rgba(190, 212, 228, 0.85);
+  font-size: 9.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 1.55;
+  white-space: nowrap;
+}

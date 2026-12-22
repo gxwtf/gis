@@ -1,0 +1,5092 @@
+[
+ {
+  "name": "北京市",
+  "fullName": "北京市",
+  "lat": 39.905,
+  "lon": 116.4053,
+  "level": "province",
+  "adcode": 110000,
+  "province": "北京市",
+  "city": null
+ },
+ {
+  "name": "东城区",
+  "fullName": "北京市 东城区",
+  "lat": 39.9175,
+  "lon": 116.4188,
+  "level": "district",
+  "adcode": 110101,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "西城区",
+  "fullName": "北京市 西城区",
+  "lat": 39.9153,
+  "lon": 116.3668,
+  "level": "district",
+  "adcode": 110102,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "朝阳区",
+  "fullName": "北京市 朝阳区",
+  "lat": 39.9215,
+  "lon": 116.4864,
+  "level": "district",
+  "adcode": 110105,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "丰台区",
+  "fullName": "北京市 丰台区",
+  "lat": 39.8636,
+  "lon": 116.287,
+  "level": "district",
+  "adcode": 110106,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "石景山区",
+  "fullName": "北京市 石景山区",
+  "lat": 39.9146,
+  "lon": 116.1954,
+  "level": "district",
+  "adcode": 110107,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "海淀区",
+  "fullName": "北京市 海淀区",
+  "lat": 39.9561,
+  "lon": 116.3103,
+  "level": "district",
+  "adcode": 110108,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "门头沟区",
+  "fullName": "北京市 门头沟区",
+  "lat": 39.9372,
+  "lon": 116.1054,
+  "level": "district",
+  "adcode": 110109,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "房山区",
+  "fullName": "北京市 房山区",
+  "lat": 39.7355,
+  "lon": 116.1392,
+  "level": "district",
+  "adcode": 110111,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "通州区",
+  "fullName": "北京市 通州区",
+  "lat": 39.9025,
+  "lon": 116.6586,
+  "level": "district",
+  "adcode": 110112,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "顺义区",
+  "fullName": "北京市 顺义区",
+  "lat": 40.1289,
+  "lon": 116.6535,
+  "level": "district",
+  "adcode": 110113,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "昌平区",
+  "fullName": "北京市 昌平区",
+  "lat": 40.2181,
+  "lon": 116.2359,
+  "level": "district",
+  "adcode": 110114,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "大兴区",
+  "fullName": "北京市 大兴区",
+  "lat": 39.7289,
+  "lon": 116.338,
+  "level": "district",
+  "adcode": 110115,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "怀柔区",
+  "fullName": "北京市 怀柔区",
+  "lat": 40.3243,
+  "lon": 116.6371,
+  "level": "district",
+  "adcode": 110116,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "平谷区",
+  "fullName": "北京市 平谷区",
+  "lat": 40.1448,
+  "lon": 117.1123,
+  "level": "district",
+  "adcode": 110117,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "密云区",
+  "fullName": "北京市 密云区",
+  "lat": 40.3774,
+  "lon": 116.8434,
+  "level": "district",
+  "adcode": 110118,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "延庆区",
+  "fullName": "北京市 延庆区",
+  "lat": 40.4653,
+  "lon": 115.985,
+  "level": "district",
+  "adcode": 110119,
+  "province": "北京市",
+  "city": "北京市"
+ },
+ {
+  "name": "天津市",
+  "fullName": "天津市",
+  "lat": 39.1256,
+  "lon": 117.1902,
+  "level": "province",
+  "adcode": 120000,
+  "province": "天津市",
+  "city": null
+ },
+ {
+  "name": "和平区",
+  "fullName": "天津市 和平区",
+  "lat": 39.1183,
+  "lon": 117.1959,
+  "level": "district",
+  "adcode": 120101,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "河东区",
+  "fullName": "天津市 河东区",
+  "lat": 39.1221,
+  "lon": 117.2266,
+  "level": "district",
+  "adcode": 120102,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "河西区",
+  "fullName": "天津市 河西区",
+  "lat": 39.1019,
+  "lon": 117.2175,
+  "level": "district",
+  "adcode": 120103,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "南开区",
+  "fullName": "天津市 南开区",
+  "lat": 39.1205,
+  "lon": 117.1641,
+  "level": "district",
+  "adcode": 120104,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "河北区",
+  "fullName": "天津市 河北区",
+  "lat": 39.1566,
+  "lon": 117.2016,
+  "level": "district",
+  "adcode": 120105,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "红桥区",
+  "fullName": "天津市 红桥区",
+  "lat": 39.1751,
+  "lon": 117.1633,
+  "level": "district",
+  "adcode": 120106,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "东丽区",
+  "fullName": "天津市 东丽区",
+  "lat": 39.0878,
+  "lon": 117.314,
+  "level": "district",
+  "adcode": 120110,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "西青区",
+  "fullName": "天津市 西青区",
+  "lat": 39.1394,
+  "lon": 117.0122,
+  "level": "district",
+  "adcode": 120111,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "津南区",
+  "fullName": "天津市 津南区",
+  "lat": 38.9896,
+  "lon": 117.3825,
+  "level": "district",
+  "adcode": 120112,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "北辰区",
+  "fullName": "天津市 北辰区",
+  "lat": 39.2256,
+  "lon": 117.1348,
+  "level": "district",
+  "adcode": 120113,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "武清区",
+  "fullName": "天津市 武清区",
+  "lat": 39.3769,
+  "lon": 117.058,
+  "level": "district",
+  "adcode": 120114,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "宝坻区",
+  "fullName": "天津市 宝坻区",
+  "lat": 39.717,
+  "lon": 117.3081,
+  "level": "district",
+  "adcode": 120115,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "滨海新区",
+  "fullName": "天津市 滨海新区",
+  "lat": 39.0328,
+  "lon": 117.6542,
+  "level": "district",
+  "adcode": 120116,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "宁河区",
+  "fullName": "天津市 宁河区",
+  "lat": 39.3289,
+  "lon": 117.8283,
+  "level": "district",
+  "adcode": 120117,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "静海区",
+  "fullName": "天津市 静海区",
+  "lat": 38.9357,
+  "lon": 116.9253,
+  "level": "district",
+  "adcode": 120118,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "蓟州区",
+  "fullName": "天津市 蓟州区",
+  "lat": 40.0453,
+  "lon": 117.4074,
+  "level": "district",
+  "adcode": 120119,
+  "province": "天津市",
+  "city": "天津市"
+ },
+ {
+  "name": "河北省",
+  "fullName": "河北省",
+  "lat": 38.0455,
+  "lon": 114.5025,
+  "level": "province",
+  "adcode": 130000,
+  "province": "河北省",
+  "city": null
+ },
+ {
+  "name": "石家庄市",
+  "fullName": "河北省 石家庄市",
+  "lat": 38.0455,
+  "lon": 114.5025,
+  "level": "city",
+  "adcode": 130100,
+  "province": "河北省",
+  "city": "石家庄市"
+ },
+ {
+  "name": "唐山市",
+  "fullName": "河北省 唐山市",
+  "lat": 39.6351,
+  "lon": 118.1754,
+  "level": "city",
+  "adcode": 130200,
+  "province": "河北省",
+  "city": "唐山市"
+ },
+ {
+  "name": "秦皇岛市",
+  "fullName": "河北省 秦皇岛市",
+  "lat": 39.9425,
+  "lon": 119.5866,
+  "level": "city",
+  "adcode": 130300,
+  "province": "河北省",
+  "city": "秦皇岛市"
+ },
+ {
+  "name": "邯郸市",
+  "fullName": "河北省 邯郸市",
+  "lat": 36.6123,
+  "lon": 114.4907,
+  "level": "city",
+  "adcode": 130400,
+  "province": "河北省",
+  "city": "邯郸市"
+ },
+ {
+  "name": "邢台市",
+  "fullName": "河北省 邢台市",
+  "lat": 37.0682,
+  "lon": 114.5089,
+  "level": "city",
+  "adcode": 130500,
+  "province": "河北省",
+  "city": "邢台市"
+ },
+ {
+  "name": "保定市",
+  "fullName": "河北省 保定市",
+  "lat": 38.8677,
+  "lon": 115.4823,
+  "level": "city",
+  "adcode": 130600,
+  "province": "河北省",
+  "city": "保定市"
+ },
+ {
+  "name": "张家口市",
+  "fullName": "河北省 张家口市",
+  "lat": 40.8119,
+  "lon": 114.8841,
+  "level": "city",
+  "adcode": 130700,
+  "province": "河北省",
+  "city": "张家口市"
+ },
+ {
+  "name": "承德市",
+  "fullName": "河北省 承德市",
+  "lat": 40.9762,
+  "lon": 117.9392,
+  "level": "city",
+  "adcode": 130800,
+  "province": "河北省",
+  "city": "承德市"
+ },
+ {
+  "name": "沧州市",
+  "fullName": "河北省 沧州市",
+  "lat": 38.3106,
+  "lon": 116.8575,
+  "level": "city",
+  "adcode": 130900,
+  "province": "河北省",
+  "city": "沧州市"
+ },
+ {
+  "name": "廊坊市",
+  "fullName": "河北省 廊坊市",
+  "lat": 39.5239,
+  "lon": 116.7044,
+  "level": "city",
+  "adcode": 131000,
+  "province": "河北省",
+  "city": "廊坊市"
+ },
+ {
+  "name": "衡水市",
+  "fullName": "河北省 衡水市",
+  "lat": 37.7351,
+  "lon": 115.666,
+  "level": "city",
+  "adcode": 131100,
+  "province": "河北省",
+  "city": "衡水市"
+ },
+ {
+  "name": "山西省",
+  "fullName": "山西省",
+  "lat": 37.857,
+  "lon": 112.5492,
+  "level": "province",
+  "adcode": 140000,
+  "province": "山西省",
+  "city": null
+ },
+ {
+  "name": "太原市",
+  "fullName": "山西省 太原市",
+  "lat": 37.857,
+  "lon": 112.5492,
+  "level": "city",
+  "adcode": 140100,
+  "province": "山西省",
+  "city": "太原市"
+ },
+ {
+  "name": "大同市",
+  "fullName": "山西省 大同市",
+  "lat": 40.0903,
+  "lon": 113.2953,
+  "level": "city",
+  "adcode": 140200,
+  "province": "山西省",
+  "city": "大同市"
+ },
+ {
+  "name": "阳泉市",
+  "fullName": "山西省 阳泉市",
+  "lat": 37.8612,
+  "lon": 113.5833,
+  "level": "city",
+  "adcode": 140300,
+  "province": "山西省",
+  "city": "阳泉市"
+ },
+ {
+  "name": "长治市",
+  "fullName": "山西省 长治市",
+  "lat": 36.1911,
+  "lon": 113.1136,
+  "level": "city",
+  "adcode": 140400,
+  "province": "山西省",
+  "city": "长治市"
+ },
+ {
+  "name": "晋城市",
+  "fullName": "山西省 晋城市",
+  "lat": 35.4976,
+  "lon": 112.8513,
+  "level": "city",
+  "adcode": 140500,
+  "province": "山西省",
+  "city": "晋城市"
+ },
+ {
+  "name": "朔州市",
+  "fullName": "山西省 朔州市",
+  "lat": 39.3313,
+  "lon": 112.4334,
+  "level": "city",
+  "adcode": 140600,
+  "province": "山西省",
+  "city": "朔州市"
+ },
+ {
+  "name": "晋中市",
+  "fullName": "山西省 晋中市",
+  "lat": 37.6965,
+  "lon": 112.7365,
+  "level": "city",
+  "adcode": 140700,
+  "province": "山西省",
+  "city": "晋中市"
+ },
+ {
+  "name": "运城市",
+  "fullName": "山西省 运城市",
+  "lat": 35.0228,
+  "lon": 111.004,
+  "level": "city",
+  "adcode": 140800,
+  "province": "山西省",
+  "city": "运城市"
+ },
+ {
+  "name": "忻州市",
+  "fullName": "山西省 忻州市",
+  "lat": 38.4177,
+  "lon": 112.7335,
+  "level": "city",
+  "adcode": 140900,
+  "province": "山西省",
+  "city": "忻州市"
+ },
+ {
+  "name": "临汾市",
+  "fullName": "山西省 临汾市",
+  "lat": 36.0842,
+  "lon": 111.518,
+  "level": "city",
+  "adcode": 141000,
+  "province": "山西省",
+  "city": "临汾市"
+ },
+ {
+  "name": "吕梁市",
+  "fullName": "山西省 吕梁市",
+  "lat": 37.5244,
+  "lon": 111.1343,
+  "level": "city",
+  "adcode": 141100,
+  "province": "山西省",
+  "city": "吕梁市"
+ },
+ {
+  "name": "内蒙古自治区",
+  "fullName": "内蒙古自治区",
+  "lat": 40.8183,
+  "lon": 111.6708,
+  "level": "province",
+  "adcode": 150000,
+  "province": "内蒙古自治区",
+  "city": null
+ },
+ {
+  "name": "呼和浩特市",
+  "fullName": "内蒙古自治区 呼和浩特市",
+  "lat": 40.8183,
+  "lon": 111.6708,
+  "level": "city",
+  "adcode": 150100,
+  "province": "内蒙古自治区",
+  "city": "呼和浩特市"
+ },
+ {
+  "name": "包头市",
+  "fullName": "内蒙古自治区 包头市",
+  "lat": 40.6582,
+  "lon": 109.8404,
+  "level": "city",
+  "adcode": 150200,
+  "province": "内蒙古自治区",
+  "city": "包头市"
+ },
+ {
+  "name": "乌海市",
+  "fullName": "内蒙古自治区 乌海市",
+  "lat": 39.6737,
+  "lon": 106.8256,
+  "level": "city",
+  "adcode": 150300,
+  "province": "内蒙古自治区",
+  "city": "乌海市"
+ },
+ {
+  "name": "赤峰市",
+  "fullName": "内蒙古自治区 赤峰市",
+  "lat": 42.2753,
+  "lon": 118.9568,
+  "level": "city",
+  "adcode": 150400,
+  "province": "内蒙古自治区",
+  "city": "赤峰市"
+ },
+ {
+  "name": "通辽市",
+  "fullName": "内蒙古自治区 通辽市",
+  "lat": 43.6174,
+  "lon": 122.2631,
+  "level": "city",
+  "adcode": 150500,
+  "province": "内蒙古自治区",
+  "city": "通辽市"
+ },
+ {
+  "name": "鄂尔多斯市",
+  "fullName": "内蒙古自治区 鄂尔多斯市",
+  "lat": 39.8172,
+  "lon": 109.9903,
+  "level": "city",
+  "adcode": 150600,
+  "province": "内蒙古自治区",
+  "city": "鄂尔多斯市"
+ },
+ {
+  "name": "呼伦贝尔市",
+  "fullName": "内蒙古自治区 呼伦贝尔市",
+  "lat": 49.2153,
+  "lon": 119.7582,
+  "level": "city",
+  "adcode": 150700,
+  "province": "内蒙古自治区",
+  "city": "呼伦贝尔市"
+ },
+ {
+  "name": "巴彦淖尔市",
+  "fullName": "内蒙古自治区 巴彦淖尔市",
+  "lat": 40.7574,
+  "lon": 107.417,
+  "level": "city",
+  "adcode": 150800,
+  "province": "内蒙古自治区",
+  "city": "巴彦淖尔市"
+ },
+ {
+  "name": "乌兰察布市",
+  "fullName": "内蒙古自治区 乌兰察布市",
+  "lat": 41.0341,
+  "lon": 113.1145,
+  "level": "city",
+  "adcode": 150900,
+  "province": "内蒙古自治区",
+  "city": "乌兰察布市"
+ },
+ {
+  "name": "兴安盟",
+  "fullName": "内蒙古自治区 兴安盟",
+  "lat": 46.0763,
+  "lon": 122.0703,
+  "level": "city",
+  "adcode": 152200,
+  "province": "内蒙古自治区",
+  "city": "兴安盟"
+ },
+ {
+  "name": "锡林郭勒盟",
+  "fullName": "内蒙古自治区 锡林郭勒盟",
+  "lat": 43.944,
+  "lon": 116.091,
+  "level": "city",
+  "adcode": 152500,
+  "province": "内蒙古自治区",
+  "city": "锡林郭勒盟"
+ },
+ {
+  "name": "阿拉善盟",
+  "fullName": "内蒙古自治区 阿拉善盟",
+  "lat": 38.8448,
+  "lon": 105.7064,
+  "level": "city",
+  "adcode": 152900,
+  "province": "内蒙古自治区",
+  "city": "阿拉善盟"
+ },
+ {
+  "name": "辽宁省",
+  "fullName": "辽宁省",
+  "lat": 41.7968,
+  "lon": 123.4291,
+  "level": "province",
+  "adcode": 210000,
+  "province": "辽宁省",
+  "city": null
+ },
+ {
+  "name": "沈阳市",
+  "fullName": "辽宁省 沈阳市",
+  "lat": 41.7968,
+  "lon": 123.4291,
+  "level": "city",
+  "adcode": 210100,
+  "province": "辽宁省",
+  "city": "沈阳市"
+ },
+ {
+  "name": "大连市",
+  "fullName": "辽宁省 大连市",
+  "lat": 38.9146,
+  "lon": 121.6186,
+  "level": "city",
+  "adcode": 210200,
+  "province": "辽宁省",
+  "city": "大连市"
+ },
+ {
+  "name": "鞍山市",
+  "fullName": "辽宁省 鞍山市",
+  "lat": 41.1106,
+  "lon": 122.9956,
+  "level": "city",
+  "adcode": 210300,
+  "province": "辽宁省",
+  "city": "鞍山市"
+ },
+ {
+  "name": "抚顺市",
+  "fullName": "辽宁省 抚顺市",
+  "lat": 41.876,
+  "lon": 123.9211,
+  "level": "city",
+  "adcode": 210400,
+  "province": "辽宁省",
+  "city": "抚顺市"
+ },
+ {
+  "name": "本溪市",
+  "fullName": "辽宁省 本溪市",
+  "lat": 41.2979,
+  "lon": 123.7705,
+  "level": "city",
+  "adcode": 210500,
+  "province": "辽宁省",
+  "city": "本溪市"
+ },
+ {
+  "name": "丹东市",
+  "fullName": "辽宁省 丹东市",
+  "lat": 40.1243,
+  "lon": 124.383,
+  "level": "city",
+  "adcode": 210600,
+  "province": "辽宁省",
+  "city": "丹东市"
+ },
+ {
+  "name": "锦州市",
+  "fullName": "辽宁省 锦州市",
+  "lat": 41.1193,
+  "lon": 121.1357,
+  "level": "city",
+  "adcode": 210700,
+  "province": "辽宁省",
+  "city": "锦州市"
+ },
+ {
+  "name": "营口市",
+  "fullName": "辽宁省 营口市",
+  "lat": 40.6674,
+  "lon": 122.2352,
+  "level": "city",
+  "adcode": 210800,
+  "province": "辽宁省",
+  "city": "营口市"
+ },
+ {
+  "name": "阜新市",
+  "fullName": "辽宁省 阜新市",
+  "lat": 42.0118,
+  "lon": 121.649,
+  "level": "city",
+  "adcode": 210900,
+  "province": "辽宁省",
+  "city": "阜新市"
+ },
+ {
+  "name": "辽阳市",
+  "fullName": "辽宁省 辽阳市",
+  "lat": 41.2694,
+  "lon": 123.1815,
+  "level": "city",
+  "adcode": 211000,
+  "province": "辽宁省",
+  "city": "辽阳市"
+ },
+ {
+  "name": "盘锦市",
+  "fullName": "辽宁省 盘锦市",
+  "lat": 41.1245,
+  "lon": 122.0696,
+  "level": "city",
+  "adcode": 211100,
+  "province": "辽宁省",
+  "city": "盘锦市"
+ },
+ {
+  "name": "铁岭市",
+  "fullName": "辽宁省 铁岭市",
+  "lat": 42.2906,
+  "lon": 123.8443,
+  "level": "city",
+  "adcode": 211200,
+  "province": "辽宁省",
+  "city": "铁岭市"
+ },
+ {
+  "name": "朝阳市",
+  "fullName": "辽宁省 朝阳市",
+  "lat": 41.5768,
+  "lon": 120.4512,
+  "level": "city",
+  "adcode": 211300,
+  "province": "辽宁省",
+  "city": "朝阳市"
+ },
+ {
+  "name": "葫芦岛市",
+  "fullName": "辽宁省 葫芦岛市",
+  "lat": 40.7556,
+  "lon": 120.8564,
+  "level": "city",
+  "adcode": 211400,
+  "province": "辽宁省",
+  "city": "葫芦岛市"
+ },
+ {
+  "name": "吉林省",
+  "fullName": "吉林省",
+  "lat": 43.8868,
+  "lon": 125.3245,
+  "level": "province",
+  "adcode": 220000,
+  "province": "吉林省",
+  "city": null
+ },
+ {
+  "name": "长春市",
+  "fullName": "吉林省 长春市",
+  "lat": 43.8868,
+  "lon": 125.3245,
+  "level": "city",
+  "adcode": 220100,
+  "province": "吉林省",
+  "city": "长春市"
+ },
+ {
+  "name": "吉林市",
+  "fullName": "吉林省 吉林市",
+  "lat": 43.8436,
+  "lon": 126.553,
+  "level": "city",
+  "adcode": 220200,
+  "province": "吉林省",
+  "city": "吉林市"
+ },
+ {
+  "name": "四平市",
+  "fullName": "吉林省 四平市",
+  "lat": 43.1703,
+  "lon": 124.3708,
+  "level": "city",
+  "adcode": 220300,
+  "province": "吉林省",
+  "city": "四平市"
+ },
+ {
+  "name": "辽源市",
+  "fullName": "吉林省 辽源市",
+  "lat": 42.9027,
+  "lon": 125.1453,
+  "level": "city",
+  "adcode": 220400,
+  "province": "吉林省",
+  "city": "辽源市"
+ },
+ {
+  "name": "通化市",
+  "fullName": "吉林省 通化市",
+  "lat": 41.7212,
+  "lon": 125.9365,
+  "level": "city",
+  "adcode": 220500,
+  "province": "吉林省",
+  "city": "通化市"
+ },
+ {
+  "name": "白山市",
+  "fullName": "吉林省 白山市",
+  "lat": 41.9425,
+  "lon": 126.4278,
+  "level": "city",
+  "adcode": 220600,
+  "province": "吉林省",
+  "city": "白山市"
+ },
+ {
+  "name": "松原市",
+  "fullName": "吉林省 松原市",
+  "lat": 45.1182,
+  "lon": 124.8236,
+  "level": "city",
+  "adcode": 220700,
+  "province": "吉林省",
+  "city": "松原市"
+ },
+ {
+  "name": "白城市",
+  "fullName": "吉林省 白城市",
+  "lat": 45.619,
+  "lon": 122.8411,
+  "level": "city",
+  "adcode": 220800,
+  "province": "吉林省",
+  "city": "白城市"
+ },
+ {
+  "name": "延边朝鲜族自治州",
+  "fullName": "吉林省 延边朝鲜族自治州",
+  "lat": 42.9048,
+  "lon": 129.5132,
+  "level": "city",
+  "adcode": 222400,
+  "province": "吉林省",
+  "city": "延边朝鲜族自治州"
+ },
+ {
+  "name": "黑龙江省",
+  "fullName": "黑龙江省",
+  "lat": 45.757,
+  "lon": 126.6425,
+  "level": "province",
+  "adcode": 230000,
+  "province": "黑龙江省",
+  "city": null
+ },
+ {
+  "name": "哈尔滨市",
+  "fullName": "黑龙江省 哈尔滨市",
+  "lat": 45.757,
+  "lon": 126.6425,
+  "level": "city",
+  "adcode": 230100,
+  "province": "黑龙江省",
+  "city": "哈尔滨市"
+ },
+ {
+  "name": "齐齐哈尔市",
+  "fullName": "黑龙江省 齐齐哈尔市",
+  "lat": 47.3421,
+  "lon": 123.9579,
+  "level": "city",
+  "adcode": 230200,
+  "province": "黑龙江省",
+  "city": "齐齐哈尔市"
+ },
+ {
+  "name": "鸡西市",
+  "fullName": "黑龙江省 鸡西市",
+  "lat": 45.3,
+  "lon": 130.976,
+  "level": "city",
+  "adcode": 230300,
+  "province": "黑龙江省",
+  "city": "鸡西市"
+ },
+ {
+  "name": "鹤岗市",
+  "fullName": "黑龙江省 鹤岗市",
+  "lat": 47.3321,
+  "lon": 130.2775,
+  "level": "city",
+  "adcode": 230400,
+  "province": "黑龙江省",
+  "city": "鹤岗市"
+ },
+ {
+  "name": "双鸭山市",
+  "fullName": "黑龙江省 双鸭山市",
+  "lat": 46.6434,
+  "lon": 131.1573,
+  "level": "city",
+  "adcode": 230500,
+  "province": "黑龙江省",
+  "city": "双鸭山市"
+ },
+ {
+  "name": "大庆市",
+  "fullName": "黑龙江省 大庆市",
+  "lat": 46.5907,
+  "lon": 125.1127,
+  "level": "city",
+  "adcode": 230600,
+  "province": "黑龙江省",
+  "city": "大庆市"
+ },
+ {
+  "name": "伊春市",
+  "fullName": "黑龙江省 伊春市",
+  "lat": 47.7248,
+  "lon": 128.8994,
+  "level": "city",
+  "adcode": 230700,
+  "province": "黑龙江省",
+  "city": "伊春市"
+ },
+ {
+  "name": "佳木斯市",
+  "fullName": "黑龙江省 佳木斯市",
+  "lat": 46.8096,
+  "lon": 130.3616,
+  "level": "city",
+  "adcode": 230800,
+  "province": "黑龙江省",
+  "city": "佳木斯市"
+ },
+ {
+  "name": "七台河市",
+  "fullName": "黑龙江省 七台河市",
+  "lat": 45.7713,
+  "lon": 131.0156,
+  "level": "city",
+  "adcode": 230900,
+  "province": "黑龙江省",
+  "city": "七台河市"
+ },
+ {
+  "name": "牡丹江市",
+  "fullName": "黑龙江省 牡丹江市",
+  "lat": 44.583,
+  "lon": 129.6186,
+  "level": "city",
+  "adcode": 231000,
+  "province": "黑龙江省",
+  "city": "牡丹江市"
+ },
+ {
+  "name": "黑河市",
+  "fullName": "黑龙江省 黑河市",
+  "lat": 50.2496,
+  "lon": 127.499,
+  "level": "city",
+  "adcode": 231100,
+  "province": "黑龙江省",
+  "city": "黑河市"
+ },
+ {
+  "name": "绥化市",
+  "fullName": "黑龙江省 绥化市",
+  "lat": 46.6374,
+  "lon": 126.9929,
+  "level": "city",
+  "adcode": 231200,
+  "province": "黑龙江省",
+  "city": "绥化市"
+ },
+ {
+  "name": "大兴安岭地区",
+  "fullName": "黑龙江省 大兴安岭地区",
+  "lat": 52.3353,
+  "lon": 124.7115,
+  "level": "city",
+  "adcode": 232700,
+  "province": "黑龙江省",
+  "city": "大兴安岭地区"
+ },
+ {
+  "name": "上海市",
+  "fullName": "上海市",
+  "lat": 31.2317,
+  "lon": 121.4726,
+  "level": "province",
+  "adcode": 310000,
+  "province": "上海市",
+  "city": null
+ },
+ {
+  "name": "黄浦区",
+  "fullName": "上海市 黄浦区",
+  "lat": 31.2228,
+  "lon": 121.4903,
+  "level": "district",
+  "adcode": 310101,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "徐汇区",
+  "fullName": "上海市 徐汇区",
+  "lat": 31.18,
+  "lon": 121.4375,
+  "level": "district",
+  "adcode": 310104,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "长宁区",
+  "fullName": "上海市 长宁区",
+  "lat": 31.2181,
+  "lon": 121.4222,
+  "level": "district",
+  "adcode": 310105,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "静安区",
+  "fullName": "上海市 静安区",
+  "lat": 31.229,
+  "lon": 121.4482,
+  "level": "district",
+  "adcode": 310106,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "普陀区",
+  "fullName": "上海市 普陀区",
+  "lat": 31.2417,
+  "lon": 121.3925,
+  "level": "district",
+  "adcode": 310107,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "虹口区",
+  "fullName": "上海市 虹口区",
+  "lat": 31.261,
+  "lon": 121.4918,
+  "level": "district",
+  "adcode": 310109,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "杨浦区",
+  "fullName": "上海市 杨浦区",
+  "lat": 31.2708,
+  "lon": 121.5228,
+  "level": "district",
+  "adcode": 310110,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "闵行区",
+  "fullName": "上海市 闵行区",
+  "lat": 31.1117,
+  "lon": 121.376,
+  "level": "district",
+  "adcode": 310112,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "宝山区",
+  "fullName": "上海市 宝山区",
+  "lat": 31.3989,
+  "lon": 121.4899,
+  "level": "district",
+  "adcode": 310113,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "嘉定区",
+  "fullName": "上海市 嘉定区",
+  "lat": 31.3835,
+  "lon": 121.2503,
+  "level": "district",
+  "adcode": 310114,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "浦东新区",
+  "fullName": "上海市 浦东新区",
+  "lat": 31.2459,
+  "lon": 121.5677,
+  "level": "district",
+  "adcode": 310115,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "金山区",
+  "fullName": "上海市 金山区",
+  "lat": 30.7247,
+  "lon": 121.3307,
+  "level": "district",
+  "adcode": 310116,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "松江区",
+  "fullName": "上海市 松江区",
+  "lat": 31.0305,
+  "lon": 121.2235,
+  "level": "district",
+  "adcode": 310117,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "青浦区",
+  "fullName": "上海市 青浦区",
+  "lat": 31.1512,
+  "lon": 121.113,
+  "level": "district",
+  "adcode": 310118,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "奉贤区",
+  "fullName": "上海市 奉贤区",
+  "lat": 30.9123,
+  "lon": 121.4585,
+  "level": "district",
+  "adcode": 310120,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "崇明区",
+  "fullName": "上海市 崇明区",
+  "lat": 31.6269,
+  "lon": 121.3975,
+  "level": "district",
+  "adcode": 310151,
+  "province": "上海市",
+  "city": "上海市"
+ },
+ {
+  "name": "江苏省",
+  "fullName": "江苏省",
+  "lat": 32.0415,
+  "lon": 118.7674,
+  "level": "province",
+  "adcode": 320000,
+  "province": "江苏省",
+  "city": null
+ },
+ {
+  "name": "南京市",
+  "fullName": "江苏省 南京市",
+  "lat": 32.0415,
+  "lon": 118.7674,
+  "level": "city",
+  "adcode": 320100,
+  "province": "江苏省",
+  "city": "南京市"
+ },
+ {
+  "name": "无锡市",
+  "fullName": "江苏省 无锡市",
+  "lat": 31.5747,
+  "lon": 120.3017,
+  "level": "city",
+  "adcode": 320200,
+  "province": "江苏省",
+  "city": "无锡市"
+ },
+ {
+  "name": "徐州市",
+  "fullName": "江苏省 徐州市",
+  "lat": 34.2618,
+  "lon": 117.1848,
+  "level": "city",
+  "adcode": 320300,
+  "province": "江苏省",
+  "city": "徐州市"
+ },
+ {
+  "name": "常州市",
+  "fullName": "江苏省 常州市",
+  "lat": 31.7728,
+  "lon": 119.947,
+  "level": "city",
+  "adcode": 320400,
+  "province": "江苏省",
+  "city": "常州市"
+ },
+ {
+  "name": "苏州市",
+  "fullName": "江苏省 苏州市",
+  "lat": 31.2994,
+  "lon": 120.6196,
+  "level": "city",
+  "adcode": 320500,
+  "province": "江苏省",
+  "city": "苏州市"
+ },
+ {
+  "name": "南通市",
+  "fullName": "江苏省 南通市",
+  "lat": 32.0162,
+  "lon": 120.8646,
+  "level": "city",
+  "adcode": 320600,
+  "province": "江苏省",
+  "city": "南通市"
+ },
+ {
+  "name": "连云港市",
+  "fullName": "江苏省 连云港市",
+  "lat": 34.6,
+  "lon": 119.1788,
+  "level": "city",
+  "adcode": 320700,
+  "province": "江苏省",
+  "city": "连云港市"
+ },
+ {
+  "name": "淮安市",
+  "fullName": "江苏省 淮安市",
+  "lat": 33.5975,
+  "lon": 119.0213,
+  "level": "city",
+  "adcode": 320800,
+  "province": "江苏省",
+  "city": "淮安市"
+ },
+ {
+  "name": "盐城市",
+  "fullName": "江苏省 盐城市",
+  "lat": 33.3776,
+  "lon": 120.14,
+  "level": "city",
+  "adcode": 320900,
+  "province": "江苏省",
+  "city": "盐城市"
+ },
+ {
+  "name": "扬州市",
+  "fullName": "江苏省 扬州市",
+  "lat": 32.3932,
+  "lon": 119.421,
+  "level": "city",
+  "adcode": 321000,
+  "province": "江苏省",
+  "city": "扬州市"
+ },
+ {
+  "name": "镇江市",
+  "fullName": "江苏省 镇江市",
+  "lat": 32.2044,
+  "lon": 119.4528,
+  "level": "city",
+  "adcode": 321100,
+  "province": "江苏省",
+  "city": "镇江市"
+ },
+ {
+  "name": "泰州市",
+  "fullName": "江苏省 泰州市",
+  "lat": 32.4849,
+  "lon": 119.9152,
+  "level": "city",
+  "adcode": 321200,
+  "province": "江苏省",
+  "city": "泰州市"
+ },
+ {
+  "name": "宿迁市",
+  "fullName": "江苏省 宿迁市",
+  "lat": 33.963,
+  "lon": 118.2752,
+  "level": "city",
+  "adcode": 321300,
+  "province": "江苏省",
+  "city": "宿迁市"
+ },
+ {
+  "name": "浙江省",
+  "fullName": "浙江省",
+  "lat": 30.2875,
+  "lon": 120.1536,
+  "level": "province",
+  "adcode": 330000,
+  "province": "浙江省",
+  "city": null
+ },
+ {
+  "name": "杭州市",
+  "fullName": "浙江省 杭州市",
+  "lat": 30.2875,
+  "lon": 120.1536,
+  "level": "city",
+  "adcode": 330100,
+  "province": "浙江省",
+  "city": "杭州市"
+ },
+ {
+  "name": "宁波市",
+  "fullName": "浙江省 宁波市",
+  "lat": 29.8684,
+  "lon": 121.5498,
+  "level": "city",
+  "adcode": 330200,
+  "province": "浙江省",
+  "city": "宁波市"
+ },
+ {
+  "name": "温州市",
+  "fullName": "浙江省 温州市",
+  "lat": 28.0006,
+  "lon": 120.6721,
+  "level": "city",
+  "adcode": 330300,
+  "province": "浙江省",
+  "city": "温州市"
+ },
+ {
+  "name": "嘉兴市",
+  "fullName": "浙江省 嘉兴市",
+  "lat": 30.7627,
+  "lon": 120.7509,
+  "level": "city",
+  "adcode": 330400,
+  "province": "浙江省",
+  "city": "嘉兴市"
+ },
+ {
+  "name": "湖州市",
+  "fullName": "浙江省 湖州市",
+  "lat": 30.8672,
+  "lon": 120.1024,
+  "level": "city",
+  "adcode": 330500,
+  "province": "浙江省",
+  "city": "湖州市"
+ },
+ {
+  "name": "绍兴市",
+  "fullName": "浙江省 绍兴市",
+  "lat": 29.9971,
+  "lon": 120.5821,
+  "level": "city",
+  "adcode": 330600,
+  "province": "浙江省",
+  "city": "绍兴市"
+ },
+ {
+  "name": "金华市",
+  "fullName": "浙江省 金华市",
+  "lat": 29.0895,
+  "lon": 119.6495,
+  "level": "city",
+  "adcode": 330700,
+  "province": "浙江省",
+  "city": "金华市"
+ },
+ {
+  "name": "衢州市",
+  "fullName": "浙江省 衢州市",
+  "lat": 28.9417,
+  "lon": 118.8726,
+  "level": "city",
+  "adcode": 330800,
+  "province": "浙江省",
+  "city": "衢州市"
+ },
+ {
+  "name": "舟山市",
+  "fullName": "浙江省 舟山市",
+  "lat": 30.016,
+  "lon": 122.1069,
+  "level": "city",
+  "adcode": 330900,
+  "province": "浙江省",
+  "city": "舟山市"
+ },
+ {
+  "name": "台州市",
+  "fullName": "浙江省 台州市",
+  "lat": 28.6614,
+  "lon": 121.4286,
+  "level": "city",
+  "adcode": 331000,
+  "province": "浙江省",
+  "city": "台州市"
+ },
+ {
+  "name": "丽水市",
+  "fullName": "浙江省 丽水市",
+  "lat": 28.452,
+  "lon": 119.9218,
+  "level": "city",
+  "adcode": 331100,
+  "province": "浙江省",
+  "city": "丽水市"
+ },
+ {
+  "name": "安徽省",
+  "fullName": "安徽省",
+  "lat": 31.8612,
+  "lon": 117.283,
+  "level": "province",
+  "adcode": 340000,
+  "province": "安徽省",
+  "city": null
+ },
+ {
+  "name": "合肥市",
+  "fullName": "安徽省 合肥市",
+  "lat": 31.8612,
+  "lon": 117.283,
+  "level": "city",
+  "adcode": 340100,
+  "province": "安徽省",
+  "city": "合肥市"
+ },
+ {
+  "name": "芜湖市",
+  "fullName": "安徽省 芜湖市",
+  "lat": 31.3263,
+  "lon": 118.3765,
+  "level": "city",
+  "adcode": 340200,
+  "province": "安徽省",
+  "city": "芜湖市"
+ },
+ {
+  "name": "蚌埠市",
+  "fullName": "安徽省 蚌埠市",
+  "lat": 32.9397,
+  "lon": 117.3632,
+  "level": "city",
+  "adcode": 340300,
+  "province": "安徽省",
+  "city": "蚌埠市"
+ },
+ {
+  "name": "淮南市",
+  "fullName": "安徽省 淮南市",
+  "lat": 32.6476,
+  "lon": 117.0183,
+  "level": "city",
+  "adcode": 340400,
+  "province": "安徽省",
+  "city": "淮南市"
+ },
+ {
+  "name": "马鞍山市",
+  "fullName": "安徽省 马鞍山市",
+  "lat": 31.6894,
+  "lon": 118.5079,
+  "level": "city",
+  "adcode": 340500,
+  "province": "安徽省",
+  "city": "马鞍山市"
+ },
+ {
+  "name": "淮北市",
+  "fullName": "安徽省 淮北市",
+  "lat": 33.9717,
+  "lon": 116.7947,
+  "level": "city",
+  "adcode": 340600,
+  "province": "安徽省",
+  "city": "淮北市"
+ },
+ {
+  "name": "铜陵市",
+  "fullName": "安徽省 铜陵市",
+  "lat": 30.9299,
+  "lon": 117.8166,
+  "level": "city",
+  "adcode": 340700,
+  "province": "安徽省",
+  "city": "铜陵市"
+ },
+ {
+  "name": "安庆市",
+  "fullName": "安徽省 安庆市",
+  "lat": 30.5088,
+  "lon": 117.0436,
+  "level": "city",
+  "adcode": 340800,
+  "province": "安徽省",
+  "city": "安庆市"
+ },
+ {
+  "name": "黄山市",
+  "fullName": "安徽省 黄山市",
+  "lat": 29.7092,
+  "lon": 118.3173,
+  "level": "city",
+  "adcode": 341000,
+  "province": "安徽省",
+  "city": "黄山市"
+ },
+ {
+  "name": "滁州市",
+  "fullName": "安徽省 滁州市",
+  "lat": 32.3036,
+  "lon": 118.3163,
+  "level": "city",
+  "adcode": 341100,
+  "province": "安徽省",
+  "city": "滁州市"
+ },
+ {
+  "name": "阜阳市",
+  "fullName": "安徽省 阜阳市",
+  "lat": 32.897,
+  "lon": 115.8197,
+  "level": "city",
+  "adcode": 341200,
+  "province": "安徽省",
+  "city": "阜阳市"
+ },
+ {
+  "name": "宿州市",
+  "fullName": "安徽省 宿州市",
+  "lat": 33.6339,
+  "lon": 116.9841,
+  "level": "city",
+  "adcode": 341300,
+  "province": "安徽省",
+  "city": "宿州市"
+ },
+ {
+  "name": "六安市",
+  "fullName": "安徽省 六安市",
+  "lat": 31.7529,
+  "lon": 116.5077,
+  "level": "city",
+  "adcode": 341500,
+  "province": "安徽省",
+  "city": "六安市"
+ },
+ {
+  "name": "亳州市",
+  "fullName": "安徽省 亳州市",
+  "lat": 33.8693,
+  "lon": 115.7829,
+  "level": "city",
+  "adcode": 341600,
+  "province": "安徽省",
+  "city": "亳州市"
+ },
+ {
+  "name": "池州市",
+  "fullName": "安徽省 池州市",
+  "lat": 30.656,
+  "lon": 117.4892,
+  "level": "city",
+  "adcode": 341700,
+  "province": "安徽省",
+  "city": "池州市"
+ },
+ {
+  "name": "宣城市",
+  "fullName": "安徽省 宣城市",
+  "lat": 30.9457,
+  "lon": 118.758,
+  "level": "city",
+  "adcode": 341800,
+  "province": "安徽省",
+  "city": "宣城市"
+ },
+ {
+  "name": "福建省",
+  "fullName": "福建省",
+  "lat": 26.0753,
+  "lon": 119.3062,
+  "level": "province",
+  "adcode": 350000,
+  "province": "福建省",
+  "city": null
+ },
+ {
+  "name": "福州市",
+  "fullName": "福建省 福州市",
+  "lat": 26.0753,
+  "lon": 119.3062,
+  "level": "city",
+  "adcode": 350100,
+  "province": "福建省",
+  "city": "福州市"
+ },
+ {
+  "name": "厦门市",
+  "fullName": "福建省 厦门市",
+  "lat": 24.4905,
+  "lon": 118.1102,
+  "level": "city",
+  "adcode": 350200,
+  "province": "福建省",
+  "city": "厦门市"
+ },
+ {
+  "name": "莆田市",
+  "fullName": "福建省 莆田市",
+  "lat": 25.431,
+  "lon": 119.0076,
+  "level": "city",
+  "adcode": 350300,
+  "province": "福建省",
+  "city": "莆田市"
+ },
+ {
+  "name": "三明市",
+  "fullName": "福建省 三明市",
+  "lat": 26.2654,
+  "lon": 117.635,
+  "level": "city",
+  "adcode": 350400,
+  "province": "福建省",
+  "city": "三明市"
+ },
+ {
+  "name": "泉州市",
+  "fullName": "福建省 泉州市",
+  "lat": 24.9089,
+  "lon": 118.5894,
+  "level": "city",
+  "adcode": 350500,
+  "province": "福建省",
+  "city": "泉州市"
+ },
+ {
+  "name": "漳州市",
+  "fullName": "福建省 漳州市",
+  "lat": 24.5109,
+  "lon": 117.6618,
+  "level": "city",
+  "adcode": 350600,
+  "province": "福建省",
+  "city": "漳州市"
+ },
+ {
+  "name": "南平市",
+  "fullName": "福建省 南平市",
+  "lat": 26.6356,
+  "lon": 118.1785,
+  "level": "city",
+  "adcode": 350700,
+  "province": "福建省",
+  "city": "南平市"
+ },
+ {
+  "name": "龙岩市",
+  "fullName": "福建省 龙岩市",
+  "lat": 25.0916,
+  "lon": 117.0298,
+  "level": "city",
+  "adcode": 350800,
+  "province": "福建省",
+  "city": "龙岩市"
+ },
+ {
+  "name": "宁德市",
+  "fullName": "福建省 宁德市",
+  "lat": 26.6592,
+  "lon": 119.5271,
+  "level": "city",
+  "adcode": 350900,
+  "province": "福建省",
+  "city": "宁德市"
+ },
+ {
+  "name": "江西省",
+  "fullName": "江西省",
+  "lat": 28.6765,
+  "lon": 115.8922,
+  "level": "province",
+  "adcode": 360000,
+  "province": "江西省",
+  "city": null
+ },
+ {
+  "name": "南昌市",
+  "fullName": "江西省 南昌市",
+  "lat": 28.6765,
+  "lon": 115.8922,
+  "level": "city",
+  "adcode": 360100,
+  "province": "江西省",
+  "city": "南昌市"
+ },
+ {
+  "name": "景德镇市",
+  "fullName": "江西省 景德镇市",
+  "lat": 29.2926,
+  "lon": 117.2147,
+  "level": "city",
+  "adcode": 360200,
+  "province": "江西省",
+  "city": "景德镇市"
+ },
+ {
+  "name": "萍乡市",
+  "fullName": "江西省 萍乡市",
+  "lat": 27.6229,
+  "lon": 113.8522,
+  "level": "city",
+  "adcode": 360300,
+  "province": "江西省",
+  "city": "萍乡市"
+ },
+ {
+  "name": "九江市",
+  "fullName": "江西省 九江市",
+  "lat": 29.712,
+  "lon": 115.9928,
+  "level": "city",
+  "adcode": 360400,
+  "province": "江西省",
+  "city": "九江市"
+ },
+ {
+  "name": "新余市",
+  "fullName": "江西省 新余市",
+  "lat": 27.8108,
+  "lon": 114.9308,
+  "level": "city",
+  "adcode": 360500,
+  "province": "江西省",
+  "city": "新余市"
+ },
+ {
+  "name": "鹰潭市",
+  "fullName": "江西省 鹰潭市",
+  "lat": 28.2386,
+  "lon": 117.0338,
+  "level": "city",
+  "adcode": 360600,
+  "province": "江西省",
+  "city": "鹰潭市"
+ },
+ {
+  "name": "赣州市",
+  "fullName": "江西省 赣州市",
+  "lat": 25.851,
+  "lon": 114.9403,
+  "level": "city",
+  "adcode": 360700,
+  "province": "江西省",
+  "city": "赣州市"
+ },
+ {
+  "name": "吉安市",
+  "fullName": "江西省 吉安市",
+  "lat": 27.1117,
+  "lon": 114.9864,
+  "level": "city",
+  "adcode": 360800,
+  "province": "江西省",
+  "city": "吉安市"
+ },
+ {
+  "name": "宜春市",
+  "fullName": "江西省 宜春市",
+  "lat": 27.8043,
+  "lon": 114.3911,
+  "level": "city",
+  "adcode": 360900,
+  "province": "江西省",
+  "city": "宜春市"
+ },
+ {
+  "name": "抚州市",
+  "fullName": "江西省 抚州市",
+  "lat": 27.9839,
+  "lon": 116.3584,
+  "level": "city",
+  "adcode": 361000,
+  "province": "江西省",
+  "city": "抚州市"
+ },
+ {
+  "name": "上饶市",
+  "fullName": "江西省 上饶市",
+  "lat": 28.4444,
+  "lon": 117.9712,
+  "level": "city",
+  "adcode": 361100,
+  "province": "江西省",
+  "city": "上饶市"
+ },
+ {
+  "name": "山东省",
+  "fullName": "山东省",
+  "lat": 36.6758,
+  "lon": 117.0009,
+  "level": "province",
+  "adcode": 370000,
+  "province": "山东省",
+  "city": null
+ },
+ {
+  "name": "济南市",
+  "fullName": "山东省 济南市",
+  "lat": 36.6758,
+  "lon": 117.0009,
+  "level": "city",
+  "adcode": 370100,
+  "province": "山东省",
+  "city": "济南市"
+ },
+ {
+  "name": "青岛市",
+  "fullName": "山东省 青岛市",
+  "lat": 36.083,
+  "lon": 120.3552,
+  "level": "city",
+  "adcode": 370200,
+  "province": "山东省",
+  "city": "青岛市"
+ },
+ {
+  "name": "淄博市",
+  "fullName": "山东省 淄博市",
+  "lat": 36.8149,
+  "lon": 118.0476,
+  "level": "city",
+  "adcode": 370300,
+  "province": "山东省",
+  "city": "淄博市"
+ },
+ {
+  "name": "枣庄市",
+  "fullName": "山东省 枣庄市",
+  "lat": 34.8564,
+  "lon": 117.558,
+  "level": "city",
+  "adcode": 370400,
+  "province": "山东省",
+  "city": "枣庄市"
+ },
+ {
+  "name": "东营市",
+  "fullName": "山东省 东营市",
+  "lat": 37.4346,
+  "lon": 118.6647,
+  "level": "city",
+  "adcode": 370500,
+  "province": "山东省",
+  "city": "东营市"
+ },
+ {
+  "name": "烟台市",
+  "fullName": "山东省 烟台市",
+  "lat": 37.5393,
+  "lon": 121.3914,
+  "level": "city",
+  "adcode": 370600,
+  "province": "山东省",
+  "city": "烟台市"
+ },
+ {
+  "name": "潍坊市",
+  "fullName": "山东省 潍坊市",
+  "lat": 36.7093,
+  "lon": 119.1071,
+  "level": "city",
+  "adcode": 370700,
+  "province": "山东省",
+  "city": "潍坊市"
+ },
+ {
+  "name": "济宁市",
+  "fullName": "山东省 济宁市",
+  "lat": 35.4154,
+  "lon": 116.5872,
+  "level": "city",
+  "adcode": 370800,
+  "province": "山东省",
+  "city": "济宁市"
+ },
+ {
+  "name": "泰安市",
+  "fullName": "山东省 泰安市",
+  "lat": 36.195,
+  "lon": 117.1291,
+  "level": "city",
+  "adcode": 370900,
+  "province": "山东省",
+  "city": "泰安市"
+ },
+ {
+  "name": "威海市",
+  "fullName": "山东省 威海市",
+  "lat": 37.5097,
+  "lon": 122.1164,
+  "level": "city",
+  "adcode": 371000,
+  "province": "山东省",
+  "city": "威海市"
+ },
+ {
+  "name": "日照市",
+  "fullName": "山东省 日照市",
+  "lat": 35.4286,
+  "lon": 119.4612,
+  "level": "city",
+  "adcode": 371100,
+  "province": "山东省",
+  "city": "日照市"
+ },
+ {
+  "name": "临沂市",
+  "fullName": "山东省 临沂市",
+  "lat": 35.0653,
+  "lon": 118.3264,
+  "level": "city",
+  "adcode": 371300,
+  "province": "山东省",
+  "city": "临沂市"
+ },
+ {
+  "name": "德州市",
+  "fullName": "山东省 德州市",
+  "lat": 37.454,
+  "lon": 116.3074,
+  "level": "city",
+  "adcode": 371400,
+  "province": "山东省",
+  "city": "德州市"
+ },
+ {
+  "name": "聊城市",
+  "fullName": "山东省 聊城市",
+  "lat": 36.456,
+  "lon": 115.9804,
+  "level": "city",
+  "adcode": 371500,
+  "province": "山东省",
+  "city": "聊城市"
+ },
+ {
+  "name": "滨州市",
+  "fullName": "山东省 滨州市",
+  "lat": 37.3835,
+  "lon": 118.017,
+  "level": "city",
+  "adcode": 371600,
+  "province": "山东省",
+  "city": "滨州市"
+ },
+ {
+  "name": "菏泽市",
+  "fullName": "山东省 菏泽市",
+  "lat": 35.2465,
+  "lon": 115.4694,
+  "level": "city",
+  "adcode": 371700,
+  "province": "山东省",
+  "city": "菏泽市"
+ },
+ {
+  "name": "河南省",
+  "fullName": "河南省",
+  "lat": 34.758,
+  "lon": 113.6654,
+  "level": "province",
+  "adcode": 410000,
+  "province": "河南省",
+  "city": null
+ },
+ {
+  "name": "郑州市",
+  "fullName": "河南省 郑州市",
+  "lat": 34.758,
+  "lon": 113.6654,
+  "level": "city",
+  "adcode": 410100,
+  "province": "河南省",
+  "city": "郑州市"
+ },
+ {
+  "name": "开封市",
+  "fullName": "河南省 开封市",
+  "lat": 34.797,
+  "lon": 114.3414,
+  "level": "city",
+  "adcode": 410200,
+  "province": "河南省",
+  "city": "开封市"
+ },
+ {
+  "name": "洛阳市",
+  "fullName": "河南省 洛阳市",
+  "lat": 34.663,
+  "lon": 112.4345,
+  "level": "city",
+  "adcode": 410300,
+  "province": "河南省",
+  "city": "洛阳市"
+ },
+ {
+  "name": "平顶山市",
+  "fullName": "河南省 平顶山市",
+  "lat": 33.7352,
+  "lon": 113.3077,
+  "level": "city",
+  "adcode": 410400,
+  "province": "河南省",
+  "city": "平顶山市"
+ },
+ {
+  "name": "安阳市",
+  "fullName": "河南省 安阳市",
+  "lat": 36.1034,
+  "lon": 114.3525,
+  "level": "city",
+  "adcode": 410500,
+  "province": "河南省",
+  "city": "安阳市"
+ },
+ {
+  "name": "鹤壁市",
+  "fullName": "河南省 鹤壁市",
+  "lat": 35.7482,
+  "lon": 114.2954,
+  "level": "city",
+  "adcode": 410600,
+  "province": "河南省",
+  "city": "鹤壁市"
+ },
+ {
+  "name": "新乡市",
+  "fullName": "河南省 新乡市",
+  "lat": 35.3026,
+  "lon": 113.884,
+  "level": "city",
+  "adcode": 410700,
+  "province": "河南省",
+  "city": "新乡市"
+ },
+ {
+  "name": "焦作市",
+  "fullName": "河南省 焦作市",
+  "lat": 35.239,
+  "lon": 113.2383,
+  "level": "city",
+  "adcode": 410800,
+  "province": "河南省",
+  "city": "焦作市"
+ },
+ {
+  "name": "濮阳市",
+  "fullName": "河南省 濮阳市",
+  "lat": 35.7682,
+  "lon": 115.0413,
+  "level": "city",
+  "adcode": 410900,
+  "province": "河南省",
+  "city": "濮阳市"
+ },
+ {
+  "name": "许昌市",
+  "fullName": "河南省 许昌市",
+  "lat": 34.023,
+  "lon": 113.8261,
+  "level": "city",
+  "adcode": 411000,
+  "province": "河南省",
+  "city": "许昌市"
+ },
+ {
+  "name": "漯河市",
+  "fullName": "河南省 漯河市",
+  "lat": 33.5759,
+  "lon": 114.0264,
+  "level": "city",
+  "adcode": 411100,
+  "province": "河南省",
+  "city": "漯河市"
+ },
+ {
+  "name": "三门峡市",
+  "fullName": "河南省 三门峡市",
+  "lat": 34.7773,
+  "lon": 111.1941,
+  "level": "city",
+  "adcode": 411200,
+  "province": "河南省",
+  "city": "三门峡市"
+ },
+ {
+  "name": "南阳市",
+  "fullName": "河南省 南阳市",
+  "lat": 32.9991,
+  "lon": 112.5409,
+  "level": "city",
+  "adcode": 411300,
+  "province": "河南省",
+  "city": "南阳市"
+ },
+ {
+  "name": "商丘市",
+  "fullName": "河南省 商丘市",
+  "lat": 34.4371,
+  "lon": 115.6505,
+  "level": "city",
+  "adcode": 411400,
+  "province": "河南省",
+  "city": "商丘市"
+ },
+ {
+  "name": "信阳市",
+  "fullName": "河南省 信阳市",
+  "lat": 32.1233,
+  "lon": 114.075,
+  "level": "city",
+  "adcode": 411500,
+  "province": "河南省",
+  "city": "信阳市"
+ },
+ {
+  "name": "周口市",
+  "fullName": "河南省 周口市",
+  "lat": 33.6204,
+  "lon": 114.6497,
+  "level": "city",
+  "adcode": 411600,
+  "province": "河南省",
+  "city": "周口市"
+ },
+ {
+  "name": "驻马店市",
+  "fullName": "河南省 驻马店市",
+  "lat": 32.9802,
+  "lon": 114.0247,
+  "level": "city",
+  "adcode": 411700,
+  "province": "河南省",
+  "city": "驻马店市"
+ },
+ {
+  "name": "济源市",
+  "fullName": "河南省 济源市",
+  "lat": 35.0904,
+  "lon": 112.59,
+  "level": "city",
+  "adcode": 419001,
+  "province": "河南省",
+  "city": "济源市"
+ },
+ {
+  "name": "湖北省",
+  "fullName": "湖北省",
+  "lat": 30.5844,
+  "lon": 114.2986,
+  "level": "province",
+  "adcode": 420000,
+  "province": "湖北省",
+  "city": null
+ },
+ {
+  "name": "武汉市",
+  "fullName": "湖北省 武汉市",
+  "lat": 30.5844,
+  "lon": 114.2986,
+  "level": "city",
+  "adcode": 420100,
+  "province": "湖北省",
+  "city": "武汉市"
+ },
+ {
+  "name": "黄石市",
+  "fullName": "湖北省 黄石市",
+  "lat": 30.2201,
+  "lon": 115.077,
+  "level": "city",
+  "adcode": 420200,
+  "province": "湖北省",
+  "city": "黄石市"
+ },
+ {
+  "name": "十堰市",
+  "fullName": "湖北省 十堰市",
+  "lat": 32.6469,
+  "lon": 110.7879,
+  "level": "city",
+  "adcode": 420300,
+  "province": "湖北省",
+  "city": "十堰市"
+ },
+ {
+  "name": "宜昌市",
+  "fullName": "湖北省 宜昌市",
+  "lat": 30.7026,
+  "lon": 111.2908,
+  "level": "city",
+  "adcode": 420500,
+  "province": "湖北省",
+  "city": "宜昌市"
+ },
+ {
+  "name": "襄阳市",
+  "fullName": "湖北省 襄阳市",
+  "lat": 32.0424,
+  "lon": 112.1441,
+  "level": "city",
+  "adcode": 420600,
+  "province": "湖北省",
+  "city": "襄阳市"
+ },
+ {
+  "name": "鄂州市",
+  "fullName": "湖北省 鄂州市",
+  "lat": 30.3965,
+  "lon": 114.8906,
+  "level": "city",
+  "adcode": 420700,
+  "province": "湖北省",
+  "city": "鄂州市"
+ },
+ {
+  "name": "荆门市",
+  "fullName": "湖北省 荆门市",
+  "lat": 31.0354,
+  "lon": 112.2043,
+  "level": "city",
+  "adcode": 420800,
+  "province": "湖北省",
+  "city": "荆门市"
+ },
+ {
+  "name": "孝感市",
+  "fullName": "湖北省 孝感市",
+  "lat": 30.9264,
+  "lon": 113.9267,
+  "level": "city",
+  "adcode": 420900,
+  "province": "湖北省",
+  "city": "孝感市"
+ },
+ {
+  "name": "荆州市",
+  "fullName": "湖北省 荆州市",
+  "lat": 30.3269,
+  "lon": 112.2381,
+  "level": "city",
+  "adcode": 421000,
+  "province": "湖北省",
+  "city": "荆州市"
+ },
+ {
+  "name": "黄冈市",
+  "fullName": "湖北省 黄冈市",
+  "lat": 30.4477,
+  "lon": 114.8794,
+  "level": "city",
+  "adcode": 421100,
+  "province": "湖北省",
+  "city": "黄冈市"
+ },
+ {
+  "name": "咸宁市",
+  "fullName": "湖北省 咸宁市",
+  "lat": 29.8328,
+  "lon": 114.329,
+  "level": "city",
+  "adcode": 421200,
+  "province": "湖北省",
+  "city": "咸宁市"
+ },
+ {
+  "name": "随州市",
+  "fullName": "湖北省 随州市",
+  "lat": 31.7175,
+  "lon": 113.3738,
+  "level": "city",
+  "adcode": 421300,
+  "province": "湖北省",
+  "city": "随州市"
+ },
+ {
+  "name": "恩施土家族苗族自治州",
+  "fullName": "湖北省 恩施土家族苗族自治州",
+  "lat": 30.2831,
+  "lon": 109.487,
+  "level": "city",
+  "adcode": 422800,
+  "province": "湖北省",
+  "city": "恩施土家族苗族自治州"
+ },
+ {
+  "name": "仙桃市",
+  "fullName": "湖北省 仙桃市",
+  "lat": 30.365,
+  "lon": 113.454,
+  "level": "city",
+  "adcode": 429004,
+  "province": "湖北省",
+  "city": "仙桃市"
+ },
+ {
+  "name": "潜江市",
+  "fullName": "湖北省 潜江市",
+  "lat": 30.4212,
+  "lon": 112.8969,
+  "level": "city",
+  "adcode": 429005,
+  "province": "湖北省",
+  "city": "潜江市"
+ },
+ {
+  "name": "天门市",
+  "fullName": "湖北省 天门市",
+  "lat": 30.6531,
+  "lon": 113.1659,
+  "level": "city",
+  "adcode": 429006,
+  "province": "湖北省",
+  "city": "天门市"
+ },
+ {
+  "name": "神农架林区",
+  "fullName": "湖北省 神农架林区",
+  "lat": 31.7444,
+  "lon": 110.6715,
+  "level": "city",
+  "adcode": 429021,
+  "province": "湖北省",
+  "city": "神农架林区"
+ },
+ {
+  "name": "湖南省",
+  "fullName": "湖南省",
+  "lat": 28.1941,
+  "lon": 112.9823,
+  "level": "province",
+  "adcode": 430000,
+  "province": "湖南省",
+  "city": null
+ },
+ {
+  "name": "长沙市",
+  "fullName": "湖南省 长沙市",
+  "lat": 28.1941,
+  "lon": 112.9823,
+  "level": "city",
+  "adcode": 430100,
+  "province": "湖南省",
+  "city": "长沙市"
+ },
+ {
+  "name": "株洲市",
+  "fullName": "湖南省 株洲市",
+  "lat": 27.8358,
+  "lon": 113.1517,
+  "level": "city",
+  "adcode": 430200,
+  "province": "湖南省",
+  "city": "株洲市"
+ },
+ {
+  "name": "湘潭市",
+  "fullName": "湖南省 湘潭市",
+  "lat": 27.8297,
+  "lon": 112.9441,
+  "level": "city",
+  "adcode": 430300,
+  "province": "湖南省",
+  "city": "湘潭市"
+ },
+ {
+  "name": "衡阳市",
+  "fullName": "湖南省 衡阳市",
+  "lat": 26.9004,
+  "lon": 112.6077,
+  "level": "city",
+  "adcode": 430400,
+  "province": "湖南省",
+  "city": "衡阳市"
+ },
+ {
+  "name": "邵阳市",
+  "fullName": "湖南省 邵阳市",
+  "lat": 27.2378,
+  "lon": 111.4692,
+  "level": "city",
+  "adcode": 430500,
+  "province": "湖南省",
+  "city": "邵阳市"
+ },
+ {
+  "name": "岳阳市",
+  "fullName": "湖南省 岳阳市",
+  "lat": 29.3703,
+  "lon": 113.1329,
+  "level": "city",
+  "adcode": 430600,
+  "province": "湖南省",
+  "city": "岳阳市"
+ },
+ {
+  "name": "常德市",
+  "fullName": "湖南省 常德市",
+  "lat": 29.0402,
+  "lon": 111.6913,
+  "level": "city",
+  "adcode": 430700,
+  "province": "湖南省",
+  "city": "常德市"
+ },
+ {
+  "name": "张家界市",
+  "fullName": "湖南省 张家界市",
+  "lat": 29.1274,
+  "lon": 110.4799,
+  "level": "city",
+  "adcode": 430800,
+  "province": "湖南省",
+  "city": "张家界市"
+ },
+ {
+  "name": "益阳市",
+  "fullName": "湖南省 益阳市",
+  "lat": 28.5701,
+  "lon": 112.355,
+  "level": "city",
+  "adcode": 430900,
+  "province": "湖南省",
+  "city": "益阳市"
+ },
+ {
+  "name": "郴州市",
+  "fullName": "湖南省 郴州市",
+  "lat": 25.7936,
+  "lon": 113.0321,
+  "level": "city",
+  "adcode": 431000,
+  "province": "湖南省",
+  "city": "郴州市"
+ },
+ {
+  "name": "永州市",
+  "fullName": "湖南省 永州市",
+  "lat": 26.4345,
+  "lon": 111.608,
+  "level": "city",
+  "adcode": 431100,
+  "province": "湖南省",
+  "city": "永州市"
+ },
+ {
+  "name": "怀化市",
+  "fullName": "湖南省 怀化市",
+  "lat": 27.5501,
+  "lon": 109.9782,
+  "level": "city",
+  "adcode": 431200,
+  "province": "湖南省",
+  "city": "怀化市"
+ },
+ {
+  "name": "娄底市",
+  "fullName": "湖南省 娄底市",
+  "lat": 27.7281,
+  "lon": 112.0085,
+  "level": "city",
+  "adcode": 431300,
+  "province": "湖南省",
+  "city": "娄底市"
+ },
+ {
+  "name": "湘西土家族苗族自治州",
+  "fullName": "湖南省 湘西土家族苗族自治州",
+  "lat": 28.3143,
+  "lon": 109.7397,
+  "level": "city",
+  "adcode": 433100,
+  "province": "湖南省",
+  "city": "湘西土家族苗族自治州"
+ },
+ {
+  "name": "广东省",
+  "fullName": "广东省",
+  "lat": 23.1252,
+  "lon": 113.2806,
+  "level": "province",
+  "adcode": 440000,
+  "province": "广东省",
+  "city": null
+ },
+ {
+  "name": "广州市",
+  "fullName": "广东省 广州市",
+  "lat": 23.1252,
+  "lon": 113.2806,
+  "level": "city",
+  "adcode": 440100,
+  "province": "广东省",
+  "city": "广州市"
+ },
+ {
+  "name": "韶关市",
+  "fullName": "广东省 韶关市",
+  "lat": 24.8013,
+  "lon": 113.5915,
+  "level": "city",
+  "adcode": 440200,
+  "province": "广东省",
+  "city": "韶关市"
+ },
+ {
+  "name": "深圳市",
+  "fullName": "广东省 深圳市",
+  "lat": 22.547,
+  "lon": 114.0859,
+  "level": "city",
+  "adcode": 440300,
+  "province": "广东省",
+  "city": "深圳市"
+ },
+ {
+  "name": "珠海市",
+  "fullName": "广东省 珠海市",
+  "lat": 22.225,
+  "lon": 113.554,
+  "level": "city",
+  "adcode": 440400,
+  "province": "广东省",
+  "city": "珠海市"
+ },
+ {
+  "name": "汕头市",
+  "fullName": "广东省 汕头市",
+  "lat": 23.371,
+  "lon": 116.7085,
+  "level": "city",
+  "adcode": 440500,
+  "province": "广东省",
+  "city": "汕头市"
+ },
+ {
+  "name": "佛山市",
+  "fullName": "广东省 佛山市",
+  "lat": 23.0288,
+  "lon": 113.1227,
+  "level": "city",
+  "adcode": 440600,
+  "province": "广东省",
+  "city": "佛山市"
+ },
+ {
+  "name": "江门市",
+  "fullName": "广东省 江门市",
+  "lat": 22.5904,
+  "lon": 113.0949,
+  "level": "city",
+  "adcode": 440700,
+  "province": "广东省",
+  "city": "江门市"
+ },
+ {
+  "name": "湛江市",
+  "fullName": "广东省 湛江市",
+  "lat": 21.2749,
+  "lon": 110.365,
+  "level": "city",
+  "adcode": 440800,
+  "province": "广东省",
+  "city": "湛江市"
+ },
+ {
+  "name": "茂名市",
+  "fullName": "广东省 茂名市",
+  "lat": 21.6598,
+  "lon": 110.9192,
+  "level": "city",
+  "adcode": 440900,
+  "province": "广东省",
+  "city": "茂名市"
+ },
+ {
+  "name": "肇庆市",
+  "fullName": "广东省 肇庆市",
+  "lat": 23.0515,
+  "lon": 112.4725,
+  "level": "city",
+  "adcode": 441200,
+  "province": "广东省",
+  "city": "肇庆市"
+ },
+ {
+  "name": "惠州市",
+  "fullName": "广东省 惠州市",
+  "lat": 23.0794,
+  "lon": 114.4126,
+  "level": "city",
+  "adcode": 441300,
+  "province": "广东省",
+  "city": "惠州市"
+ },
+ {
+  "name": "梅州市",
+  "fullName": "广东省 梅州市",
+  "lat": 24.2991,
+  "lon": 116.1176,
+  "level": "city",
+  "adcode": 441400,
+  "province": "广东省",
+  "city": "梅州市"
+ },
+ {
+  "name": "汕尾市",
+  "fullName": "广东省 汕尾市",
+  "lat": 22.7745,
+  "lon": 115.3642,
+  "level": "city",
+  "adcode": 441500,
+  "province": "广东省",
+  "city": "汕尾市"
+ },
+ {
+  "name": "河源市",
+  "fullName": "广东省 河源市",
+  "lat": 23.7463,
+  "lon": 114.6978,
+  "level": "city",
+  "adcode": 441600,
+  "province": "广东省",
+  "city": "河源市"
+ },
+ {
+  "name": "阳江市",
+  "fullName": "广东省 阳江市",
+  "lat": 21.8592,
+  "lon": 111.9751,
+  "level": "city",
+  "adcode": 441700,
+  "province": "广东省",
+  "city": "阳江市"
+ },
+ {
+  "name": "清远市",
+  "fullName": "广东省 清远市",
+  "lat": 23.685,
+  "lon": 113.0512,
+  "level": "city",
+  "adcode": 441800,
+  "province": "广东省",
+  "city": "清远市"
+ },
+ {
+  "name": "东莞市",
+  "fullName": "广东省 东莞市",
+  "lat": 23.0462,
+  "lon": 113.7463,
+  "level": "city",
+  "adcode": 441900,
+  "province": "广东省",
+  "city": "东莞市"
+ },
+ {
+  "name": "中山市",
+  "fullName": "广东省 中山市",
+  "lat": 22.5211,
+  "lon": 113.3824,
+  "level": "city",
+  "adcode": 442000,
+  "province": "广东省",
+  "city": "中山市"
+ },
+ {
+  "name": "潮州市",
+  "fullName": "广东省 潮州市",
+  "lat": 23.6617,
+  "lon": 116.6323,
+  "level": "city",
+  "adcode": 445100,
+  "province": "广东省",
+  "city": "潮州市"
+ },
+ {
+  "name": "揭阳市",
+  "fullName": "广东省 揭阳市",
+  "lat": 23.5438,
+  "lon": 116.3557,
+  "level": "city",
+  "adcode": 445200,
+  "province": "广东省",
+  "city": "揭阳市"
+ },
+ {
+  "name": "云浮市",
+  "fullName": "广东省 云浮市",
+  "lat": 22.9298,
+  "lon": 112.0444,
+  "level": "city",
+  "adcode": 445300,
+  "province": "广东省",
+  "city": "云浮市"
+ },
+ {
+  "name": "广西壮族自治区",
+  "fullName": "广西壮族自治区",
+  "lat": 22.824,
+  "lon": 108.32,
+  "level": "province",
+  "adcode": 450000,
+  "province": "广西壮族自治区",
+  "city": null
+ },
+ {
+  "name": "南宁市",
+  "fullName": "广西壮族自治区 南宁市",
+  "lat": 22.824,
+  "lon": 108.32,
+  "level": "city",
+  "adcode": 450100,
+  "province": "广西壮族自治区",
+  "city": "南宁市"
+ },
+ {
+  "name": "柳州市",
+  "fullName": "广西壮族自治区 柳州市",
+  "lat": 24.3146,
+  "lon": 109.4117,
+  "level": "city",
+  "adcode": 450200,
+  "province": "广西壮族自治区",
+  "city": "柳州市"
+ },
+ {
+  "name": "桂林市",
+  "fullName": "广西壮族自治区 桂林市",
+  "lat": 25.2742,
+  "lon": 110.2991,
+  "level": "city",
+  "adcode": 450300,
+  "province": "广西壮族自治区",
+  "city": "桂林市"
+ },
+ {
+  "name": "梧州市",
+  "fullName": "广西壮族自治区 梧州市",
+  "lat": 23.4748,
+  "lon": 111.2976,
+  "level": "city",
+  "adcode": 450400,
+  "province": "广西壮族自治区",
+  "city": "梧州市"
+ },
+ {
+  "name": "北海市",
+  "fullName": "广西壮族自治区 北海市",
+  "lat": 21.4733,
+  "lon": 109.1193,
+  "level": "city",
+  "adcode": 450500,
+  "province": "广西壮族自治区",
+  "city": "北海市"
+ },
+ {
+  "name": "防城港市",
+  "fullName": "广西壮族自治区 防城港市",
+  "lat": 21.6146,
+  "lon": 108.3455,
+  "level": "city",
+  "adcode": 450600,
+  "province": "广西壮族自治区",
+  "city": "防城港市"
+ },
+ {
+  "name": "钦州市",
+  "fullName": "广西壮族自治区 钦州市",
+  "lat": 21.9671,
+  "lon": 108.6242,
+  "level": "city",
+  "adcode": 450700,
+  "province": "广西壮族自治区",
+  "city": "钦州市"
+ },
+ {
+  "name": "贵港市",
+  "fullName": "广西壮族自治区 贵港市",
+  "lat": 23.0936,
+  "lon": 109.6021,
+  "level": "city",
+  "adcode": 450800,
+  "province": "广西壮族自治区",
+  "city": "贵港市"
+ },
+ {
+  "name": "玉林市",
+  "fullName": "广西壮族自治区 玉林市",
+  "lat": 22.6314,
+  "lon": 110.1544,
+  "level": "city",
+  "adcode": 450900,
+  "province": "广西壮族自治区",
+  "city": "玉林市"
+ },
+ {
+  "name": "百色市",
+  "fullName": "广西壮族自治区 百色市",
+  "lat": 23.8977,
+  "lon": 106.6163,
+  "level": "city",
+  "adcode": 451000,
+  "province": "广西壮族自治区",
+  "city": "百色市"
+ },
+ {
+  "name": "贺州市",
+  "fullName": "广西壮族自治区 贺州市",
+  "lat": 24.4141,
+  "lon": 111.5521,
+  "level": "city",
+  "adcode": 451100,
+  "province": "广西壮族自治区",
+  "city": "贺州市"
+ },
+ {
+  "name": "河池市",
+  "fullName": "广西壮族自治区 河池市",
+  "lat": 24.6959,
+  "lon": 108.0621,
+  "level": "city",
+  "adcode": 451200,
+  "province": "广西壮族自治区",
+  "city": "河池市"
+ },
+ {
+  "name": "来宾市",
+  "fullName": "广西壮族自治区 来宾市",
+  "lat": 23.7338,
+  "lon": 109.2298,
+  "level": "city",
+  "adcode": 451300,
+  "province": "广西壮族自治区",
+  "city": "来宾市"
+ },
+ {
+  "name": "崇左市",
+  "fullName": "广西壮族自治区 崇左市",
+  "lat": 22.4041,
+  "lon": 107.3539,
+  "level": "city",
+  "adcode": 451400,
+  "province": "广西壮族自治区",
+  "city": "崇左市"
+ },
+ {
+  "name": "海南省",
+  "fullName": "海南省",
+  "lat": 20.032,
+  "lon": 110.3312,
+  "level": "province",
+  "adcode": 460000,
+  "province": "海南省",
+  "city": null
+ },
+ {
+  "name": "海口市",
+  "fullName": "海南省 海口市",
+  "lat": 20.032,
+  "lon": 110.3312,
+  "level": "city",
+  "adcode": 460100,
+  "province": "海南省",
+  "city": "海口市"
+ },
+ {
+  "name": "三亚市",
+  "fullName": "海南省 三亚市",
+  "lat": 18.2479,
+  "lon": 109.5083,
+  "level": "city",
+  "adcode": 460200,
+  "province": "海南省",
+  "city": "三亚市"
+ },
+ {
+  "name": "三沙市",
+  "fullName": "海南省 三沙市",
+  "lat": 16.831,
+  "lon": 112.3488,
+  "level": "city",
+  "adcode": 460300,
+  "province": "海南省",
+  "city": "三沙市"
+ },
+ {
+  "name": "儋州市",
+  "fullName": "海南省 儋州市",
+  "lat": 19.5175,
+  "lon": 109.5768,
+  "level": "city",
+  "adcode": 460400,
+  "province": "海南省",
+  "city": "儋州市"
+ },
+ {
+  "name": "五指山市",
+  "fullName": "海南省 五指山市",
+  "lat": 18.7769,
+  "lon": 109.5167,
+  "level": "city",
+  "adcode": 469001,
+  "province": "海南省",
+  "city": "五指山市"
+ },
+ {
+  "name": "琼海市",
+  "fullName": "海南省 琼海市",
+  "lat": 19.246,
+  "lon": 110.4668,
+  "level": "city",
+  "adcode": 469002,
+  "province": "海南省",
+  "city": "琼海市"
+ },
+ {
+  "name": "文昌市",
+  "fullName": "海南省 文昌市",
+  "lat": 19.613,
+  "lon": 110.754,
+  "level": "city",
+  "adcode": 469005,
+  "province": "海南省",
+  "city": "文昌市"
+ },
+ {
+  "name": "万宁市",
+  "fullName": "海南省 万宁市",
+  "lat": 18.7962,
+  "lon": 110.3888,
+  "level": "city",
+  "adcode": 469006,
+  "province": "海南省",
+  "city": "万宁市"
+ },
+ {
+  "name": "东方市",
+  "fullName": "海南省 东方市",
+  "lat": 19.102,
+  "lon": 108.6538,
+  "level": "city",
+  "adcode": 469007,
+  "province": "海南省",
+  "city": "东方市"
+ },
+ {
+  "name": "定安县",
+  "fullName": "海南省 定安县",
+  "lat": 19.685,
+  "lon": 110.3492,
+  "level": "city",
+  "adcode": 469021,
+  "province": "海南省",
+  "city": "定安县"
+ },
+ {
+  "name": "屯昌县",
+  "fullName": "海南省 屯昌县",
+  "lat": 19.3629,
+  "lon": 110.1028,
+  "level": "city",
+  "adcode": 469022,
+  "province": "海南省",
+  "city": "屯昌县"
+ },
+ {
+  "name": "澄迈县",
+  "fullName": "海南省 澄迈县",
+  "lat": 19.7371,
+  "lon": 110.0071,
+  "level": "city",
+  "adcode": 469023,
+  "province": "海南省",
+  "city": "澄迈县"
+ },
+ {
+  "name": "临高县",
+  "fullName": "海南省 临高县",
+  "lat": 19.9083,
+  "lon": 109.6877,
+  "level": "city",
+  "adcode": 469024,
+  "province": "海南省",
+  "city": "临高县"
+ },
+ {
+  "name": "白沙黎族自治县",
+  "fullName": "海南省 白沙黎族自治县",
+  "lat": 19.2246,
+  "lon": 109.4526,
+  "level": "city",
+  "adcode": 469025,
+  "province": "海南省",
+  "city": "白沙黎族自治县"
+ },
+ {
+  "name": "昌江黎族自治县",
+  "fullName": "海南省 昌江黎族自治县",
+  "lat": 19.261,
+  "lon": 109.0534,
+  "level": "city",
+  "adcode": 469026,
+  "province": "海南省",
+  "city": "昌江黎族自治县"
+ },
+ {
+  "name": "乐东黎族自治县",
+  "fullName": "海南省 乐东黎族自治县",
+  "lat": 18.7476,
+  "lon": 109.1754,
+  "level": "city",
+  "adcode": 469027,
+  "province": "海南省",
+  "city": "乐东黎族自治县"
+ },
+ {
+  "name": "陵水黎族自治县",
+  "fullName": "海南省 陵水黎族自治县",
+  "lat": 18.505,
+  "lon": 110.0372,
+  "level": "city",
+  "adcode": 469028,
+  "province": "海南省",
+  "city": "陵水黎族自治县"
+ },
+ {
+  "name": "保亭黎族苗族自治县",
+  "fullName": "海南省 保亭黎族苗族自治县",
+  "lat": 18.6364,
+  "lon": 109.7025,
+  "level": "city",
+  "adcode": 469029,
+  "province": "海南省",
+  "city": "保亭黎族苗族自治县"
+ },
+ {
+  "name": "琼中黎族苗族自治县",
+  "fullName": "海南省 琼中黎族苗族自治县",
+  "lat": 19.0356,
+  "lon": 109.84,
+  "level": "city",
+  "adcode": 469030,
+  "province": "海南省",
+  "city": "琼中黎族苗族自治县"
+ },
+ {
+  "name": "重庆市",
+  "fullName": "重庆市",
+  "lat": 29.5332,
+  "lon": 106.505,
+  "level": "province",
+  "adcode": 500000,
+  "province": "重庆市",
+  "city": null
+ },
+ {
+  "name": "万州区",
+  "fullName": "重庆市 万州区",
+  "lat": 30.8078,
+  "lon": 108.3802,
+  "level": "district",
+  "adcode": 500101,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "涪陵区",
+  "fullName": "重庆市 涪陵区",
+  "lat": 29.7037,
+  "lon": 107.3949,
+  "level": "district",
+  "adcode": 500102,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "渝中区",
+  "fullName": "重庆市 渝中区",
+  "lat": 29.5567,
+  "lon": 106.5629,
+  "level": "district",
+  "adcode": 500103,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "大渡口区",
+  "fullName": "重庆市 大渡口区",
+  "lat": 29.481,
+  "lon": 106.4861,
+  "level": "district",
+  "adcode": 500104,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "江北区",
+  "fullName": "重庆市 江北区",
+  "lat": 29.5754,
+  "lon": 106.5328,
+  "level": "district",
+  "adcode": 500105,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "沙坪坝区",
+  "fullName": "重庆市 沙坪坝区",
+  "lat": 29.5412,
+  "lon": 106.4542,
+  "level": "district",
+  "adcode": 500106,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "九龙坡区",
+  "fullName": "重庆市 九龙坡区",
+  "lat": 29.5235,
+  "lon": 106.481,
+  "level": "district",
+  "adcode": 500107,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "南岸区",
+  "fullName": "重庆市 南岸区",
+  "lat": 29.524,
+  "lon": 106.5608,
+  "level": "district",
+  "adcode": 500108,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "北碚区",
+  "fullName": "重庆市 北碚区",
+  "lat": 29.8254,
+  "lon": 106.4379,
+  "level": "district",
+  "adcode": 500109,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "綦江区",
+  "fullName": "重庆市 綦江区",
+  "lat": 29.0281,
+  "lon": 106.6514,
+  "level": "district",
+  "adcode": 500110,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "大足区",
+  "fullName": "重庆市 大足区",
+  "lat": 29.7005,
+  "lon": 105.7153,
+  "level": "district",
+  "adcode": 500111,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "渝北区",
+  "fullName": "重庆市 渝北区",
+  "lat": 29.6015,
+  "lon": 106.5129,
+  "level": "district",
+  "adcode": 500112,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "巴南区",
+  "fullName": "重庆市 巴南区",
+  "lat": 29.3819,
+  "lon": 106.5194,
+  "level": "district",
+  "adcode": 500113,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "黔江区",
+  "fullName": "重庆市 黔江区",
+  "lat": 29.5275,
+  "lon": 108.7826,
+  "level": "district",
+  "adcode": 500114,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "长寿区",
+  "fullName": "重庆市 长寿区",
+  "lat": 29.8337,
+  "lon": 107.0749,
+  "level": "district",
+  "adcode": 500115,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "江津区",
+  "fullName": "重庆市 江津区",
+  "lat": 29.2834,
+  "lon": 106.2532,
+  "level": "district",
+  "adcode": 500116,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "合川区",
+  "fullName": "重庆市 合川区",
+  "lat": 29.991,
+  "lon": 106.2656,
+  "level": "district",
+  "adcode": 500117,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "永川区",
+  "fullName": "重庆市 永川区",
+  "lat": 29.3487,
+  "lon": 105.8947,
+  "level": "district",
+  "adcode": 500118,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "南川区",
+  "fullName": "重庆市 南川区",
+  "lat": 29.1566,
+  "lon": 107.0982,
+  "level": "district",
+  "adcode": 500119,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "璧山区",
+  "fullName": "重庆市 璧山区",
+  "lat": 29.5936,
+  "lon": 106.2311,
+  "level": "district",
+  "adcode": 500120,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "铜梁区",
+  "fullName": "重庆市 铜梁区",
+  "lat": 29.8399,
+  "lon": 106.0549,
+  "level": "district",
+  "adcode": 500151,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "潼南区",
+  "fullName": "重庆市 潼南区",
+  "lat": 30.1896,
+  "lon": 105.8418,
+  "level": "district",
+  "adcode": 500152,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "荣昌区",
+  "fullName": "重庆市 荣昌区",
+  "lat": 29.4036,
+  "lon": 105.5941,
+  "level": "district",
+  "adcode": 500153,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "开州区",
+  "fullName": "重庆市 开州区",
+  "lat": 31.1677,
+  "lon": 108.4133,
+  "level": "district",
+  "adcode": 500154,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "梁平区",
+  "fullName": "重庆市 梁平区",
+  "lat": 30.6722,
+  "lon": 107.8,
+  "level": "district",
+  "adcode": 500155,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "武隆区",
+  "fullName": "重庆市 武隆区",
+  "lat": 29.3238,
+  "lon": 107.7566,
+  "level": "district",
+  "adcode": 500156,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "城口县",
+  "fullName": "重庆市 城口县",
+  "lat": 31.9463,
+  "lon": 108.6649,
+  "level": "district",
+  "adcode": 500229,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "丰都县",
+  "fullName": "重庆市 丰都县",
+  "lat": 29.8664,
+  "lon": 107.7325,
+  "level": "district",
+  "adcode": 500230,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "垫江县",
+  "fullName": "重庆市 垫江县",
+  "lat": 30.33,
+  "lon": 107.3487,
+  "level": "district",
+  "adcode": 500231,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "忠县",
+  "fullName": "重庆市 忠县",
+  "lat": 30.2915,
+  "lon": 108.0375,
+  "level": "district",
+  "adcode": 500233,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "云阳县",
+  "fullName": "重庆市 云阳县",
+  "lat": 30.9305,
+  "lon": 108.6977,
+  "level": "district",
+  "adcode": 500235,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "奉节县",
+  "fullName": "重庆市 奉节县",
+  "lat": 31.02,
+  "lon": 109.4658,
+  "level": "district",
+  "adcode": 500236,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "巫山县",
+  "fullName": "重庆市 巫山县",
+  "lat": 31.0748,
+  "lon": 109.8789,
+  "level": "district",
+  "adcode": 500237,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "巫溪县",
+  "fullName": "重庆市 巫溪县",
+  "lat": 31.3966,
+  "lon": 109.6289,
+  "level": "district",
+  "adcode": 500238,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "石柱土家族自治县",
+  "fullName": "重庆市 石柱土家族自治县",
+  "lat": 29.9985,
+  "lon": 108.1124,
+  "level": "district",
+  "adcode": 500240,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "秀山土家族苗族自治县",
+  "fullName": "重庆市 秀山土家族苗族自治县",
+  "lat": 28.4448,
+  "lon": 108.996,
+  "level": "district",
+  "adcode": 500241,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "酉阳土家族苗族自治县",
+  "fullName": "重庆市 酉阳土家族苗族自治县",
+  "lat": 28.8398,
+  "lon": 108.7672,
+  "level": "district",
+  "adcode": 500242,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "彭水苗族土家族自治县",
+  "fullName": "重庆市 彭水苗族土家族自治县",
+  "lat": 29.2939,
+  "lon": 108.1666,
+  "level": "district",
+  "adcode": 500243,
+  "province": "重庆市",
+  "city": "重庆市"
+ },
+ {
+  "name": "四川省",
+  "fullName": "四川省",
+  "lat": 30.6595,
+  "lon": 104.0657,
+  "level": "province",
+  "adcode": 510000,
+  "province": "四川省",
+  "city": null
+ },
+ {
+  "name": "成都市",
+  "fullName": "四川省 成都市",
+  "lat": 30.6595,
+  "lon": 104.0657,
+  "level": "city",
+  "adcode": 510100,
+  "province": "四川省",
+  "city": "成都市"
+ },
+ {
+  "name": "自贡市",
+  "fullName": "四川省 自贡市",
+  "lat": 29.3528,
+  "lon": 104.7734,
+  "level": "city",
+  "adcode": 510300,
+  "province": "四川省",
+  "city": "自贡市"
+ },
+ {
+  "name": "攀枝花市",
+  "fullName": "四川省 攀枝花市",
+  "lat": 26.5804,
+  "lon": 101.716,
+  "level": "city",
+  "adcode": 510400,
+  "province": "四川省",
+  "city": "攀枝花市"
+ },
+ {
+  "name": "泸州市",
+  "fullName": "四川省 泸州市",
+  "lat": 28.8891,
+  "lon": 105.4433,
+  "level": "city",
+  "adcode": 510500,
+  "province": "四川省",
+  "city": "泸州市"
+ },
+ {
+  "name": "德阳市",
+  "fullName": "四川省 德阳市",
+  "lat": 31.128,
+  "lon": 104.3987,
+  "level": "city",
+  "adcode": 510600,
+  "province": "四川省",
+  "city": "德阳市"
+ },
+ {
+  "name": "绵阳市",
+  "fullName": "四川省 绵阳市",
+  "lat": 31.464,
+  "lon": 104.7417,
+  "level": "city",
+  "adcode": 510700,
+  "province": "四川省",
+  "city": "绵阳市"
+ },
+ {
+  "name": "广元市",
+  "fullName": "四川省 广元市",
+  "lat": 32.4337,
+  "lon": 105.8298,
+  "level": "city",
+  "adcode": 510800,
+  "province": "四川省",
+  "city": "广元市"
+ },
+ {
+  "name": "遂宁市",
+  "fullName": "四川省 遂宁市",
+  "lat": 30.5133,
+  "lon": 105.5713,
+  "level": "city",
+  "adcode": 510900,
+  "province": "四川省",
+  "city": "遂宁市"
+ },
+ {
+  "name": "内江市",
+  "fullName": "四川省 内江市",
+  "lat": 29.5871,
+  "lon": 105.0661,
+  "level": "city",
+  "adcode": 511000,
+  "province": "四川省",
+  "city": "内江市"
+ },
+ {
+  "name": "乐山市",
+  "fullName": "四川省 乐山市",
+  "lat": 29.582,
+  "lon": 103.7613,
+  "level": "city",
+  "adcode": 511100,
+  "province": "四川省",
+  "city": "乐山市"
+ },
+ {
+  "name": "南充市",
+  "fullName": "四川省 南充市",
+  "lat": 30.7953,
+  "lon": 106.083,
+  "level": "city",
+  "adcode": 511300,
+  "province": "四川省",
+  "city": "南充市"
+ },
+ {
+  "name": "眉山市",
+  "fullName": "四川省 眉山市",
+  "lat": 30.0483,
+  "lon": 103.8318,
+  "level": "city",
+  "adcode": 511400,
+  "province": "四川省",
+  "city": "眉山市"
+ },
+ {
+  "name": "宜宾市",
+  "fullName": "四川省 宜宾市",
+  "lat": 28.7602,
+  "lon": 104.6308,
+  "level": "city",
+  "adcode": 511500,
+  "province": "四川省",
+  "city": "宜宾市"
+ },
+ {
+  "name": "广安市",
+  "fullName": "四川省 广安市",
+  "lat": 30.4564,
+  "lon": 106.6334,
+  "level": "city",
+  "adcode": 511600,
+  "province": "四川省",
+  "city": "广安市"
+ },
+ {
+  "name": "达州市",
+  "fullName": "四川省 达州市",
+  "lat": 31.2095,
+  "lon": 107.5023,
+  "level": "city",
+  "adcode": 511700,
+  "province": "四川省",
+  "city": "达州市"
+ },
+ {
+  "name": "雅安市",
+  "fullName": "四川省 雅安市",
+  "lat": 29.9877,
+  "lon": 103.001,
+  "level": "city",
+  "adcode": 511800,
+  "province": "四川省",
+  "city": "雅安市"
+ },
+ {
+  "name": "巴中市",
+  "fullName": "四川省 巴中市",
+  "lat": 31.8588,
+  "lon": 106.7537,
+  "level": "city",
+  "adcode": 511900,
+  "province": "四川省",
+  "city": "巴中市"
+ },
+ {
+  "name": "资阳市",
+  "fullName": "四川省 资阳市",
+  "lat": 30.1222,
+  "lon": 104.6419,
+  "level": "city",
+  "adcode": 512000,
+  "province": "四川省",
+  "city": "资阳市"
+ },
+ {
+  "name": "阿坝藏族羌族自治州",
+  "fullName": "四川省 阿坝藏族羌族自治州",
+  "lat": 31.8998,
+  "lon": 102.2214,
+  "level": "city",
+  "adcode": 513200,
+  "province": "四川省",
+  "city": "阿坝藏族羌族自治州"
+ },
+ {
+  "name": "甘孜藏族自治州",
+  "fullName": "四川省 甘孜藏族自治州",
+  "lat": 30.0507,
+  "lon": 101.9638,
+  "level": "city",
+  "adcode": 513300,
+  "province": "四川省",
+  "city": "甘孜藏族自治州"
+ },
+ {
+  "name": "凉山彝族自治州",
+  "fullName": "四川省 凉山彝族自治州",
+  "lat": 27.8868,
+  "lon": 102.2587,
+  "level": "city",
+  "adcode": 513400,
+  "province": "四川省",
+  "city": "凉山彝族自治州"
+ },
+ {
+  "name": "贵州省",
+  "fullName": "贵州省",
+  "lat": 26.5783,
+  "lon": 106.7135,
+  "level": "province",
+  "adcode": 520000,
+  "province": "贵州省",
+  "city": null
+ },
+ {
+  "name": "贵阳市",
+  "fullName": "贵州省 贵阳市",
+  "lat": 26.5783,
+  "lon": 106.7135,
+  "level": "city",
+  "adcode": 520100,
+  "province": "贵州省",
+  "city": "贵阳市"
+ },
+ {
+  "name": "六盘水市",
+  "fullName": "贵州省 六盘水市",
+  "lat": 26.5846,
+  "lon": 104.8467,
+  "level": "city",
+  "adcode": 520200,
+  "province": "贵州省",
+  "city": "六盘水市"
+ },
+ {
+  "name": "遵义市",
+  "fullName": "贵州省 遵义市",
+  "lat": 27.7066,
+  "lon": 106.9373,
+  "level": "city",
+  "adcode": 520300,
+  "province": "贵州省",
+  "city": "遵义市"
+ },
+ {
+  "name": "安顺市",
+  "fullName": "贵州省 安顺市",
+  "lat": 26.2455,
+  "lon": 105.9322,
+  "level": "city",
+  "adcode": 520400,
+  "province": "贵州省",
+  "city": "安顺市"
+ },
+ {
+  "name": "毕节市",
+  "fullName": "贵州省 毕节市",
+  "lat": 27.3017,
+  "lon": 105.285,
+  "level": "city",
+  "adcode": 520500,
+  "province": "贵州省",
+  "city": "毕节市"
+ },
+ {
+  "name": "铜仁市",
+  "fullName": "贵州省 铜仁市",
+  "lat": 27.7183,
+  "lon": 109.1916,
+  "level": "city",
+  "adcode": 520600,
+  "province": "贵州省",
+  "city": "铜仁市"
+ },
+ {
+  "name": "黔西南布依族苗族自治州",
+  "fullName": "贵州省 黔西南布依族苗族自治州",
+  "lat": 25.0881,
+  "lon": 104.898,
+  "level": "city",
+  "adcode": 522300,
+  "province": "贵州省",
+  "city": "黔西南布依族苗族自治州"
+ },
+ {
+  "name": "黔东南苗族侗族自治州",
+  "fullName": "贵州省 黔东南苗族侗族自治州",
+  "lat": 26.5834,
+  "lon": 107.9775,
+  "level": "city",
+  "adcode": 522600,
+  "province": "贵州省",
+  "city": "黔东南苗族侗族自治州"
+ },
+ {
+  "name": "黔南布依族苗族自治州",
+  "fullName": "贵州省 黔南布依族苗族自治州",
+  "lat": 26.2582,
+  "lon": 107.5172,
+  "level": "city",
+  "adcode": 522700,
+  "province": "贵州省",
+  "city": "黔南布依族苗族自治州"
+ },
+ {
+  "name": "云南省",
+  "fullName": "云南省",
+  "lat": 25.0406,
+  "lon": 102.7123,
+  "level": "province",
+  "adcode": 530000,
+  "province": "云南省",
+  "city": null
+ },
+ {
+  "name": "昆明市",
+  "fullName": "云南省 昆明市",
+  "lat": 25.0406,
+  "lon": 102.7123,
+  "level": "city",
+  "adcode": 530100,
+  "province": "云南省",
+  "city": "昆明市"
+ },
+ {
+  "name": "曲靖市",
+  "fullName": "云南省 曲靖市",
+  "lat": 25.5016,
+  "lon": 103.7979,
+  "level": "city",
+  "adcode": 530300,
+  "province": "云南省",
+  "city": "曲靖市"
+ },
+ {
+  "name": "玉溪市",
+  "fullName": "云南省 玉溪市",
+  "lat": 24.3505,
+  "lon": 102.5439,
+  "level": "city",
+  "adcode": 530400,
+  "province": "云南省",
+  "city": "玉溪市"
+ },
+ {
+  "name": "保山市",
+  "fullName": "云南省 保山市",
+  "lat": 25.1118,
+  "lon": 99.1671,
+  "level": "city",
+  "adcode": 530500,
+  "province": "云南省",
+  "city": "保山市"
+ },
+ {
+  "name": "昭通市",
+  "fullName": "云南省 昭通市",
+  "lat": 27.337,
+  "lon": 103.7172,
+  "level": "city",
+  "adcode": 530600,
+  "province": "云南省",
+  "city": "昭通市"
+ },
+ {
+  "name": "丽江市",
+  "fullName": "云南省 丽江市",
+  "lat": 26.8721,
+  "lon": 100.233,
+  "level": "city",
+  "adcode": 530700,
+  "province": "云南省",
+  "city": "丽江市"
+ },
+ {
+  "name": "普洱市",
+  "fullName": "云南省 普洱市",
+  "lat": 22.7773,
+  "lon": 100.9723,
+  "level": "city",
+  "adcode": 530800,
+  "province": "云南省",
+  "city": "普洱市"
+ },
+ {
+  "name": "临沧市",
+  "fullName": "云南省 临沧市",
+  "lat": 23.8866,
+  "lon": 100.087,
+  "level": "city",
+  "adcode": 530900,
+  "province": "云南省",
+  "city": "临沧市"
+ },
+ {
+  "name": "楚雄彝族自治州",
+  "fullName": "云南省 楚雄彝族自治州",
+  "lat": 25.042,
+  "lon": 101.546,
+  "level": "city",
+  "adcode": 532300,
+  "province": "云南省",
+  "city": "楚雄彝族自治州"
+ },
+ {
+  "name": "红河哈尼族彝族自治州",
+  "fullName": "云南省 红河哈尼族彝族自治州",
+  "lat": 23.3668,
+  "lon": 103.3842,
+  "level": "city",
+  "adcode": 532500,
+  "province": "云南省",
+  "city": "红河哈尼族彝族自治州"
+ },
+ {
+  "name": "文山壮族苗族自治州",
+  "fullName": "云南省 文山壮族苗族自治州",
+  "lat": 23.3695,
+  "lon": 104.244,
+  "level": "city",
+  "adcode": 532600,
+  "province": "云南省",
+  "city": "文山壮族苗族自治州"
+ },
+ {
+  "name": "西双版纳傣族自治州",
+  "fullName": "云南省 西双版纳傣族自治州",
+  "lat": 22.0017,
+  "lon": 100.7979,
+  "level": "city",
+  "adcode": 532800,
+  "province": "云南省",
+  "city": "西双版纳傣族自治州"
+ },
+ {
+  "name": "大理白族自治州",
+  "fullName": "云南省 大理白族自治州",
+  "lat": 25.5894,
+  "lon": 100.2257,
+  "level": "city",
+  "adcode": 532900,
+  "province": "云南省",
+  "city": "大理白族自治州"
+ },
+ {
+  "name": "德宏傣族景颇族自治州",
+  "fullName": "云南省 德宏傣族景颇族自治州",
+  "lat": 24.4367,
+  "lon": 98.5784,
+  "level": "city",
+  "adcode": 533100,
+  "province": "云南省",
+  "city": "德宏傣族景颇族自治州"
+ },
+ {
+  "name": "怒江傈僳族自治州",
+  "fullName": "云南省 怒江傈僳族自治州",
+  "lat": 25.8509,
+  "lon": 98.8543,
+  "level": "city",
+  "adcode": 533300,
+  "province": "云南省",
+  "city": "怒江傈僳族自治州"
+ },
+ {
+  "name": "迪庆藏族自治州",
+  "fullName": "云南省 迪庆藏族自治州",
+  "lat": 27.8269,
+  "lon": 99.7065,
+  "level": "city",
+  "adcode": 533400,
+  "province": "云南省",
+  "city": "迪庆藏族自治州"
+ },
+ {
+  "name": "西藏自治区",
+  "fullName": "西藏自治区",
+  "lat": 29.6604,
+  "lon": 91.1322,
+  "level": "province",
+  "adcode": 540000,
+  "province": "西藏自治区",
+  "city": null
+ },
+ {
+  "name": "拉萨市",
+  "fullName": "西藏自治区 拉萨市",
+  "lat": 29.6604,
+  "lon": 91.1322,
+  "level": "city",
+  "adcode": 540100,
+  "province": "西藏自治区",
+  "city": "拉萨市"
+ },
+ {
+  "name": "日喀则市",
+  "fullName": "西藏自治区 日喀则市",
+  "lat": 29.2675,
+  "lon": 88.8851,
+  "level": "city",
+  "adcode": 540200,
+  "province": "西藏自治区",
+  "city": "日喀则市"
+ },
+ {
+  "name": "昌都市",
+  "fullName": "西藏自治区 昌都市",
+  "lat": 31.1369,
+  "lon": 97.1785,
+  "level": "city",
+  "adcode": 540300,
+  "province": "西藏自治区",
+  "city": "昌都市"
+ },
+ {
+  "name": "林芝市",
+  "fullName": "西藏自治区 林芝市",
+  "lat": 29.6547,
+  "lon": 94.3623,
+  "level": "city",
+  "adcode": 540400,
+  "province": "西藏自治区",
+  "city": "林芝市"
+ },
+ {
+  "name": "山南市",
+  "fullName": "西藏自治区 山南市",
+  "lat": 29.236,
+  "lon": 91.7665,
+  "level": "city",
+  "adcode": 540500,
+  "province": "西藏自治区",
+  "city": "山南市"
+ },
+ {
+  "name": "那曲市",
+  "fullName": "西藏自治区 那曲市",
+  "lat": 31.476,
+  "lon": 92.0602,
+  "level": "city",
+  "adcode": 540600,
+  "province": "西藏自治区",
+  "city": "那曲市"
+ },
+ {
+  "name": "阿里地区",
+  "fullName": "西藏自治区 阿里地区",
+  "lat": 32.5032,
+  "lon": 80.1055,
+  "level": "city",
+  "adcode": 542500,
+  "province": "西藏自治区",
+  "city": "阿里地区"
+ },
+ {
+  "name": "陕西省",
+  "fullName": "陕西省",
+  "lat": 34.2632,
+  "lon": 108.948,
+  "level": "province",
+  "adcode": 610000,
+  "province": "陕西省",
+  "city": null
+ },
+ {
+  "name": "西安市",
+  "fullName": "陕西省 西安市",
+  "lat": 34.2632,
+  "lon": 108.948,
+  "level": "city",
+  "adcode": 610100,
+  "province": "陕西省",
+  "city": "西安市"
+ },
+ {
+  "name": "铜川市",
+  "fullName": "陕西省 铜川市",
+  "lat": 34.9166,
+  "lon": 108.9796,
+  "level": "city",
+  "adcode": 610200,
+  "province": "陕西省",
+  "city": "铜川市"
+ },
+ {
+  "name": "宝鸡市",
+  "fullName": "陕西省 宝鸡市",
+  "lat": 34.3693,
+  "lon": 107.1449,
+  "level": "city",
+  "adcode": 610300,
+  "province": "陕西省",
+  "city": "宝鸡市"
+ },
+ {
+  "name": "咸阳市",
+  "fullName": "陕西省 咸阳市",
+  "lat": 34.3334,
+  "lon": 108.7051,
+  "level": "city",
+  "adcode": 610400,
+  "province": "陕西省",
+  "city": "咸阳市"
+ },
+ {
+  "name": "渭南市",
+  "fullName": "陕西省 渭南市",
+  "lat": 34.4994,
+  "lon": 109.5029,
+  "level": "city",
+  "adcode": 610500,
+  "province": "陕西省",
+  "city": "渭南市"
+ },
+ {
+  "name": "延安市",
+  "fullName": "陕西省 延安市",
+  "lat": 36.5965,
+  "lon": 109.4908,
+  "level": "city",
+  "adcode": 610600,
+  "province": "陕西省",
+  "city": "延安市"
+ },
+ {
+  "name": "汉中市",
+  "fullName": "陕西省 汉中市",
+  "lat": 33.0777,
+  "lon": 107.0286,
+  "level": "city",
+  "adcode": 610700,
+  "province": "陕西省",
+  "city": "汉中市"
+ },
+ {
+  "name": "榆林市",
+  "fullName": "陕西省 榆林市",
+  "lat": 38.2902,
+  "lon": 109.7412,
+  "level": "city",
+  "adcode": 610800,
+  "province": "陕西省",
+  "city": "榆林市"
+ },
+ {
+  "name": "安康市",
+  "fullName": "陕西省 安康市",
+  "lat": 32.6903,
+  "lon": 109.0293,
+  "level": "city",
+  "adcode": 610900,
+  "province": "陕西省",
+  "city": "安康市"
+ },
+ {
+  "name": "商洛市",
+  "fullName": "陕西省 商洛市",
+  "lat": 33.8683,
+  "lon": 109.9398,
+  "level": "city",
+  "adcode": 611000,
+  "province": "陕西省",
+  "city": "商洛市"
+ },
+ {
+  "name": "甘肃省",
+  "fullName": "甘肃省",
+  "lat": 36.058,
+  "lon": 103.8236,
+  "level": "province",
+  "adcode": 620000,
+  "province": "甘肃省",
+  "city": null
+ },
+ {
+  "name": "兰州市",
+  "fullName": "甘肃省 兰州市",
+  "lat": 36.058,
+  "lon": 103.8236,
+  "level": "city",
+  "adcode": 620100,
+  "province": "甘肃省",
+  "city": "兰州市"
+ },
+ {
+  "name": "嘉峪关市",
+  "fullName": "甘肃省 嘉峪关市",
+  "lat": 39.7865,
+  "lon": 98.2773,
+  "level": "city",
+  "adcode": 620200,
+  "province": "甘肃省",
+  "city": "嘉峪关市"
+ },
+ {
+  "name": "金昌市",
+  "fullName": "甘肃省 金昌市",
+  "lat": 38.5142,
+  "lon": 102.1879,
+  "level": "city",
+  "adcode": 620300,
+  "province": "甘肃省",
+  "city": "金昌市"
+ },
+ {
+  "name": "白银市",
+  "fullName": "甘肃省 白银市",
+  "lat": 36.5457,
+  "lon": 104.1736,
+  "level": "city",
+  "adcode": 620400,
+  "province": "甘肃省",
+  "city": "白银市"
+ },
+ {
+  "name": "天水市",
+  "fullName": "甘肃省 天水市",
+  "lat": 34.5785,
+  "lon": 105.725,
+  "level": "city",
+  "adcode": 620500,
+  "province": "甘肃省",
+  "city": "天水市"
+ },
+ {
+  "name": "武威市",
+  "fullName": "甘肃省 武威市",
+  "lat": 37.93,
+  "lon": 102.6347,
+  "level": "city",
+  "adcode": 620600,
+  "province": "甘肃省",
+  "city": "武威市"
+ },
+ {
+  "name": "张掖市",
+  "fullName": "甘肃省 张掖市",
+  "lat": 38.9329,
+  "lon": 100.4555,
+  "level": "city",
+  "adcode": 620700,
+  "province": "甘肃省",
+  "city": "张掖市"
+ },
+ {
+  "name": "平凉市",
+  "fullName": "甘肃省 平凉市",
+  "lat": 35.5428,
+  "lon": 106.6847,
+  "level": "city",
+  "adcode": 620800,
+  "province": "甘肃省",
+  "city": "平凉市"
+ },
+ {
+  "name": "酒泉市",
+  "fullName": "甘肃省 酒泉市",
+  "lat": 39.744,
+  "lon": 98.5108,
+  "level": "city",
+  "adcode": 620900,
+  "province": "甘肃省",
+  "city": "酒泉市"
+ },
+ {
+  "name": "庆阳市",
+  "fullName": "甘肃省 庆阳市",
+  "lat": 35.7342,
+  "lon": 107.6384,
+  "level": "city",
+  "adcode": 621000,
+  "province": "甘肃省",
+  "city": "庆阳市"
+ },
+ {
+  "name": "定西市",
+  "fullName": "甘肃省 定西市",
+  "lat": 35.5796,
+  "lon": 104.6263,
+  "level": "city",
+  "adcode": 621100,
+  "province": "甘肃省",
+  "city": "定西市"
+ },
+ {
+  "name": "陇南市",
+  "fullName": "甘肃省 陇南市",
+  "lat": 33.3886,
+  "lon": 104.9294,
+  "level": "city",
+  "adcode": 621200,
+  "province": "甘肃省",
+  "city": "陇南市"
+ },
+ {
+  "name": "临夏回族自治州",
+  "fullName": "甘肃省 临夏回族自治州",
+  "lat": 35.5994,
+  "lon": 103.212,
+  "level": "city",
+  "adcode": 622900,
+  "province": "甘肃省",
+  "city": "临夏回族自治州"
+ },
+ {
+  "name": "甘南藏族自治州",
+  "fullName": "甘肃省 甘南藏族自治州",
+  "lat": 34.9864,
+  "lon": 102.911,
+  "level": "city",
+  "adcode": 623000,
+  "province": "甘肃省",
+  "city": "甘南藏族自治州"
+ },
+ {
+  "name": "青海省",
+  "fullName": "青海省",
+  "lat": 36.6232,
+  "lon": 101.7789,
+  "level": "province",
+  "adcode": 630000,
+  "province": "青海省",
+  "city": null
+ },
+ {
+  "name": "西宁市",
+  "fullName": "青海省 西宁市",
+  "lat": 36.6232,
+  "lon": 101.7789,
+  "level": "city",
+  "adcode": 630100,
+  "province": "青海省",
+  "city": "西宁市"
+ },
+ {
+  "name": "海东市",
+  "fullName": "青海省 海东市",
+  "lat": 36.5029,
+  "lon": 102.1033,
+  "level": "city",
+  "adcode": 630200,
+  "province": "青海省",
+  "city": "海东市"
+ },
+ {
+  "name": "海北藏族自治州",
+  "fullName": "青海省 海北藏族自治州",
+  "lat": 36.9594,
+  "lon": 100.9011,
+  "level": "city",
+  "adcode": 632200,
+  "province": "青海省",
+  "city": "海北藏族自治州"
+ },
+ {
+  "name": "黄南藏族自治州",
+  "fullName": "青海省 黄南藏族自治州",
+  "lat": 35.5177,
+  "lon": 102.02,
+  "level": "city",
+  "adcode": 632300,
+  "province": "青海省",
+  "city": "黄南藏族自治州"
+ },
+ {
+  "name": "海南藏族自治州",
+  "fullName": "青海省 海南藏族自治州",
+  "lat": 36.2804,
+  "lon": 100.6195,
+  "level": "city",
+  "adcode": 632500,
+  "province": "青海省",
+  "city": "海南藏族自治州"
+ },
+ {
+  "name": "果洛藏族自治州",
+  "fullName": "青海省 果洛藏族自治州",
+  "lat": 34.4736,
+  "lon": 100.2421,
+  "level": "city",
+  "adcode": 632600,
+  "province": "青海省",
+  "city": "果洛藏族自治州"
+ },
+ {
+  "name": "玉树藏族自治州",
+  "fullName": "青海省 玉树藏族自治州",
+  "lat": 33.004,
+  "lon": 97.0085,
+  "level": "city",
+  "adcode": 632700,
+  "province": "青海省",
+  "city": "玉树藏族自治州"
+ },
+ {
+  "name": "海西蒙古族藏族自治州",
+  "fullName": "青海省 海西蒙古族藏族自治州",
+  "lat": 37.3747,
+  "lon": 97.3708,
+  "level": "city",
+  "adcode": 632800,
+  "province": "青海省",
+  "city": "海西蒙古族藏族自治州"
+ },
+ {
+  "name": "宁夏回族自治区",
+  "fullName": "宁夏回族自治区",
+  "lat": 38.4664,
+  "lon": 106.2782,
+  "level": "province",
+  "adcode": 640000,
+  "province": "宁夏回族自治区",
+  "city": null
+ },
+ {
+  "name": "银川市",
+  "fullName": "宁夏回族自治区 银川市",
+  "lat": 38.4664,
+  "lon": 106.2782,
+  "level": "city",
+  "adcode": 640100,
+  "province": "宁夏回族自治区",
+  "city": "银川市"
+ },
+ {
+  "name": "石嘴山市",
+  "fullName": "宁夏回族自治区 石嘴山市",
+  "lat": 39.0133,
+  "lon": 106.3762,
+  "level": "city",
+  "adcode": 640200,
+  "province": "宁夏回族自治区",
+  "city": "石嘴山市"
+ },
+ {
+  "name": "吴忠市",
+  "fullName": "宁夏回族自治区 吴忠市",
+  "lat": 37.9862,
+  "lon": 106.1994,
+  "level": "city",
+  "adcode": 640300,
+  "province": "宁夏回族自治区",
+  "city": "吴忠市"
+ },
+ {
+  "name": "固原市",
+  "fullName": "宁夏回族自治区 固原市",
+  "lat": 36.0046,
+  "lon": 106.2852,
+  "level": "city",
+  "adcode": 640400,
+  "province": "宁夏回族自治区",
+  "city": "固原市"
+ },
+ {
+  "name": "中卫市",
+  "fullName": "宁夏回族自治区 中卫市",
+  "lat": 37.515,
+  "lon": 105.1896,
+  "level": "city",
+  "adcode": 640500,
+  "province": "宁夏回族自治区",
+  "city": "中卫市"
+ },
+ {
+  "name": "新疆维吾尔自治区",
+  "fullName": "新疆维吾尔自治区",
+  "lat": 43.7928,
+  "lon": 87.6177,
+  "level": "province",
+  "adcode": 650000,
+  "province": "新疆维吾尔自治区",
+  "city": null
+ },
+ {
+  "name": "乌鲁木齐市",
+  "fullName": "新疆维吾尔自治区 乌鲁木齐市",
+  "lat": 43.7928,
+  "lon": 87.6177,
+  "level": "city",
+  "adcode": 650100,
+  "province": "新疆维吾尔自治区",
+  "city": "乌鲁木齐市"
+ },
+ {
+  "name": "克拉玛依市",
+  "fullName": "新疆维吾尔自治区 克拉玛依市",
+  "lat": 45.5959,
+  "lon": 84.8739,
+  "level": "city",
+  "adcode": 650200,
+  "province": "新疆维吾尔自治区",
+  "city": "克拉玛依市"
+ },
+ {
+  "name": "吐鲁番市",
+  "fullName": "新疆维吾尔自治区 吐鲁番市",
+  "lat": 42.9476,
+  "lon": 89.1841,
+  "level": "city",
+  "adcode": 650400,
+  "province": "新疆维吾尔自治区",
+  "city": "吐鲁番市"
+ },
+ {
+  "name": "哈密市",
+  "fullName": "新疆维吾尔自治区 哈密市",
+  "lat": 42.8332,
+  "lon": 93.5132,
+  "level": "city",
+  "adcode": 650500,
+  "province": "新疆维吾尔自治区",
+  "city": "哈密市"
+ },
+ {
+  "name": "昌吉回族自治州",
+  "fullName": "新疆维吾尔自治区 昌吉回族自治州",
+  "lat": 44.0146,
+  "lon": 87.304,
+  "level": "city",
+  "adcode": 652300,
+  "province": "新疆维吾尔自治区",
+  "city": "昌吉回族自治州"
+ },
+ {
+  "name": "博尔塔拉蒙古自治州",
+  "fullName": "新疆维吾尔自治区 博尔塔拉蒙古自治州",
+  "lat": 44.9033,
+  "lon": 82.0748,
+  "level": "city",
+  "adcode": 652700,
+  "province": "新疆维吾尔自治区",
+  "city": "博尔塔拉蒙古自治州"
+ },
+ {
+  "name": "巴音郭楞蒙古自治州",
+  "fullName": "新疆维吾尔自治区 巴音郭楞蒙古自治州",
+  "lat": 41.7686,
+  "lon": 86.151,
+  "level": "city",
+  "adcode": 652800,
+  "province": "新疆维吾尔自治区",
+  "city": "巴音郭楞蒙古自治州"
+ },
+ {
+  "name": "阿克苏地区",
+  "fullName": "新疆维吾尔自治区 阿克苏地区",
+  "lat": 41.1707,
+  "lon": 80.2651,
+  "level": "city",
+  "adcode": 652900,
+  "province": "新疆维吾尔自治区",
+  "city": "阿克苏地区"
+ },
+ {
+  "name": "克孜勒苏柯尔克孜自治州",
+  "fullName": "新疆维吾尔自治区 克孜勒苏柯尔克孜自治州",
+  "lat": 39.7134,
+  "lon": 76.1728,
+  "level": "city",
+  "adcode": 653000,
+  "province": "新疆维吾尔自治区",
+  "city": "克孜勒苏柯尔克孜自治州"
+ },
+ {
+  "name": "喀什地区",
+  "fullName": "新疆维吾尔自治区 喀什地区",
+  "lat": 39.4677,
+  "lon": 75.9891,
+  "level": "city",
+  "adcode": 653100,
+  "province": "新疆维吾尔自治区",
+  "city": "喀什地区"
+ },
+ {
+  "name": "和田地区",
+  "fullName": "新疆维吾尔自治区 和田地区",
+  "lat": 37.1107,
+  "lon": 79.9253,
+  "level": "city",
+  "adcode": 653200,
+  "province": "新疆维吾尔自治区",
+  "city": "和田地区"
+ },
+ {
+  "name": "伊犁哈萨克自治州",
+  "fullName": "新疆维吾尔自治区 伊犁哈萨克自治州",
+  "lat": 43.9219,
+  "lon": 81.3179,
+  "level": "city",
+  "adcode": 654000,
+  "province": "新疆维吾尔自治区",
+  "city": "伊犁哈萨克自治州"
+ },
+ {
+  "name": "塔城地区",
+  "fullName": "新疆维吾尔自治区 塔城地区",
+  "lat": 46.7463,
+  "lon": 82.9857,
+  "level": "city",
+  "adcode": 654200,
+  "province": "新疆维吾尔自治区",
+  "city": "塔城地区"
+ },
+ {
+  "name": "阿勒泰地区",
+  "fullName": "新疆维吾尔自治区 阿勒泰地区",
+  "lat": 47.8484,
+  "lon": 88.1396,
+  "level": "city",
+  "adcode": 654300,
+  "province": "新疆维吾尔自治区",
+  "city": "阿勒泰地区"
+ },
+ {
+  "name": "石河子市",
+  "fullName": "新疆维吾尔自治区 石河子市",
+  "lat": 44.3059,
+  "lon": 86.0411,
+  "level": "city",
+  "adcode": 659001,
+  "province": "新疆维吾尔自治区",
+  "city": "石河子市"
+ },
+ {
+  "name": "阿拉尔市",
+  "fullName": "新疆维吾尔自治区 阿拉尔市",
+  "lat": 40.5419,
+  "lon": 81.2859,
+  "level": "city",
+  "adcode": 659002,
+  "province": "新疆维吾尔自治区",
+  "city": "阿拉尔市"
+ },
+ {
+  "name": "图木舒克市",
+  "fullName": "新疆维吾尔自治区 图木舒克市",
+  "lat": 39.8673,
+  "lon": 79.078,
+  "level": "city",
+  "adcode": 659003,
+  "province": "新疆维吾尔自治区",
+  "city": "图木舒克市"
+ },
+ {
+  "name": "五家渠市",
+  "fullName": "新疆维吾尔自治区 五家渠市",
+  "lat": 44.1674,
+  "lon": 87.5269,
+  "level": "city",
+  "adcode": 659004,
+  "province": "新疆维吾尔自治区",
+  "city": "五家渠市"
+ },
+ {
+  "name": "北屯市",
+  "fullName": "新疆维吾尔自治区 北屯市",
+  "lat": 47.3532,
+  "lon": 87.8249,
+  "level": "city",
+  "adcode": 659005,
+  "province": "新疆维吾尔自治区",
+  "city": "北屯市"
+ },
+ {
+  "name": "铁门关市",
+  "fullName": "新疆维吾尔自治区 铁门关市",
+  "lat": 41.8273,
+  "lon": 85.5012,
+  "level": "city",
+  "adcode": 659006,
+  "province": "新疆维吾尔自治区",
+  "city": "铁门关市"
+ },
+ {
+  "name": "双河市",
+  "fullName": "新疆维吾尔自治区 双河市",
+  "lat": 44.8405,
+  "lon": 82.3537,
+  "level": "city",
+  "adcode": 659007,
+  "province": "新疆维吾尔自治区",
+  "city": "双河市"
+ },
+ {
+  "name": "可克达拉市",
+  "fullName": "新疆维吾尔自治区 可克达拉市",
+  "lat": 43.6832,
+  "lon": 80.6358,
+  "level": "city",
+  "adcode": 659008,
+  "province": "新疆维吾尔自治区",
+  "city": "可克达拉市"
+ },
+ {
+  "name": "昆玉市",
+  "fullName": "新疆维吾尔自治区 昆玉市",
+  "lat": 37.208,
+  "lon": 79.2874,
+  "level": "city",
+  "adcode": 659009,
+  "province": "新疆维吾尔自治区",
+  "city": "昆玉市"
+ },
+ {
+  "name": "胡杨河市",
+  "fullName": "新疆维吾尔自治区 胡杨河市",
+  "lat": 44.6929,
+  "lon": 84.8276,
+  "level": "city",
+  "adcode": 659010,
+  "province": "新疆维吾尔自治区",
+  "city": "胡杨河市"
+ },
+ {
+  "name": "台湾省",
+  "fullName": "台湾省",
+  "lat": 25.0443,
+  "lon": 121.5091,
+  "level": "province",
+  "adcode": 710000,
+  "province": "台湾省",
+  "city": null
+ },
+ {
+  "name": "香港特别行政区",
+  "fullName": "香港特别行政区",
+  "lat": 22.32,
+  "lon": 114.1734,
+  "level": "province",
+  "adcode": 810000,
+  "province": "香港特别行政区",
+  "city": null
+ },
+ {
+  "name": "中西区",
+  "fullName": "香港特别行政区 中西区",
+  "lat": 22.282,
+  "lon": 114.1544,
+  "level": "district",
+  "adcode": 810001,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "湾仔区",
+  "fullName": "香港特别行政区 湾仔区",
+  "lat": 22.2764,
+  "lon": 114.1829,
+  "level": "district",
+  "adcode": 810002,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "东区",
+  "fullName": "香港特别行政区 东区",
+  "lat": 22.2797,
+  "lon": 114.226,
+  "level": "district",
+  "adcode": 810003,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "南区",
+  "fullName": "香港特别行政区 南区",
+  "lat": 22.2459,
+  "lon": 114.16,
+  "level": "district",
+  "adcode": 810004,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "油尖旺区",
+  "fullName": "香港特别行政区 油尖旺区",
+  "lat": 22.3117,
+  "lon": 114.1733,
+  "level": "district",
+  "adcode": 810005,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "深水埗区",
+  "fullName": "香港特别行政区 深水埗区",
+  "lat": 22.3339,
+  "lon": 114.1632,
+  "level": "district",
+  "adcode": 810006,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "九龙城区",
+  "fullName": "香港特别行政区 九龙城区",
+  "lat": 22.3125,
+  "lon": 114.1928,
+  "level": "district",
+  "adcode": 810007,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "黄大仙区",
+  "fullName": "香港特别行政区 黄大仙区",
+  "lat": 22.3363,
+  "lon": 114.2039,
+  "level": "district",
+  "adcode": 810008,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "观塘区",
+  "fullName": "香港特别行政区 观塘区",
+  "lat": 22.3208,
+  "lon": 114.2141,
+  "level": "district",
+  "adcode": 810009,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "荃湾区",
+  "fullName": "香港特别行政区 荃湾区",
+  "lat": 22.3683,
+  "lon": 114.1211,
+  "level": "district",
+  "adcode": 810010,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "屯门区",
+  "fullName": "香港特别行政区 屯门区",
+  "lat": 22.3938,
+  "lon": 113.9766,
+  "level": "district",
+  "adcode": 810011,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "元朗区",
+  "fullName": "香港特别行政区 元朗区",
+  "lat": 22.4414,
+  "lon": 114.0324,
+  "level": "district",
+  "adcode": 810012,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "北区",
+  "fullName": "香港特别行政区 北区",
+  "lat": 22.4961,
+  "lon": 114.1474,
+  "level": "district",
+  "adcode": 810013,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "大埔区",
+  "fullName": "香港特别行政区 大埔区",
+  "lat": 22.4457,
+  "lon": 114.1717,
+  "level": "district",
+  "adcode": 810014,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "西贡区",
+  "fullName": "香港特别行政区 西贡区",
+  "lat": 22.3142,
+  "lon": 114.2646,
+  "level": "district",
+  "adcode": 810015,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "沙田区",
+  "fullName": "香港特别行政区 沙田区",
+  "lat": 22.3795,
+  "lon": 114.1954,
+  "level": "district",
+  "adcode": 810016,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "葵青区",
+  "fullName": "香港特别行政区 葵青区",
+  "lat": 22.3639,
+  "lon": 114.1393,
+  "level": "district",
+  "adcode": 810017,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "离岛区",
+  "fullName": "香港特别行政区 离岛区",
+  "lat": 22.2864,
+  "lon": 113.9461,
+  "level": "district",
+  "adcode": 810018,
+  "province": "香港特别行政区",
+  "city": "香港特别行政区"
+ },
+ {
+  "name": "澳门特别行政区",
+  "fullName": "澳门特别行政区",
+  "lat": 22.199,
+  "lon": 113.5491,
+  "level": "province",
+  "adcode": 820000,
+  "province": "澳门特别行政区",
+  "city": null
+ },
+ {
+  "name": "花地玛堂区",
+  "fullName": "澳门特别行政区 花地玛堂区",
+  "lat": 22.2079,
+  "lon": 113.5529,
+  "level": "district",
+  "adcode": 820001,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "花王堂区",
+  "fullName": "澳门特别行政区 花王堂区",
+  "lat": 22.1992,
+  "lon": 113.549,
+  "level": "district",
+  "adcode": 820002,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "望德堂区",
+  "fullName": "澳门特别行政区 望德堂区",
+  "lat": 22.1937,
+  "lon": 113.5502,
+  "level": "district",
+  "adcode": 820003,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "大堂区",
+  "fullName": "澳门特别行政区 大堂区",
+  "lat": 22.1885,
+  "lon": 113.5536,
+  "level": "district",
+  "adcode": 820004,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "风顺堂区",
+  "fullName": "澳门特别行政区 风顺堂区",
+  "lat": 22.1874,
+  "lon": 113.5419,
+  "level": "district",
+  "adcode": 820005,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "嘉模堂区",
+  "fullName": "澳门特别行政区 嘉模堂区",
+  "lat": 22.1538,
+  "lon": 113.5587,
+  "level": "district",
+  "adcode": 820006,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "路凼填海区",
+  "fullName": "澳门特别行政区 路凼填海区",
+  "lat": 22.1366,
+  "lon": 113.5696,
+  "level": "district",
+  "adcode": 820007,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ },
+ {
+  "name": "圣方济各堂区",
+  "fullName": "澳门特别行政区 圣方济各堂区",
+  "lat": 22.1235,
+  "lon": 113.56,
+  "level": "district",
+  "adcode": 820008,
+  "province": "澳门特别行政区",
+  "city": "澳门特别行政区"
+ }
+]

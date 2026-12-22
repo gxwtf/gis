@@ -1,0 +1,26 @@
+[
+ {
+  "id": "esri-imagery",
+  "name": "卫星影像",
+  "type": "xyz",
+  "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+  "maxLevel": 19,
+  "attribution": "Esri, Maxar, Earthstar Geographics"
+ },
+ {
+  "id": "esri-street",
+  "name": "街道",
+  "type": "xyz",
+  "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+  "maxLevel": 19,
+  "attribution": "Esri"
+ },
+ {
+  "id": "osm",
+  "name": "OSM",
+  "type": "xyz",
+  "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "maxLevel": 19,
+  "attribution": "© OpenStreetMap contributors"
+ }
+]

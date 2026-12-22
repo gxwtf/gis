@@ -1,0 +1,6 @@
+{
+ "date": "2026-11-10",
+ "maxLevel": 9,
+ "template": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_SNPP_CorrectedReflectance_TrueColor/default/{date}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg",
+ "attribution": "NASA GIBS / VIIRS"
+}

@@ -1,0 +1,87 @@
+{
+ "host": "https://tilecache.rainviewer.com",
+ "generated": 1762923000,
+ "frames": [
+  {
+   "time": 1762914000,
+   "path": "/v2/radar/nowcast_mock_0",
+   "type": "past"
+  },
+  {
+   "time": 1762914600,
+   "path": "/v2/radar/nowcast_mock_1",
+   "type": "past"
+  },
+  {
+   "time": 1762915200,
+   "path": "/v2/radar/nowcast_mock_2",
+   "type": "past"
+  },
+  {
+   "time": 1762915800,
+   "path": "/v2/radar/nowcast_mock_3",
+   "type": "past"
+  },
+  {
+   "time": 1762916400,
+   "path": "/v2/radar/nowcast_mock_4",
+   "type": "past"
+  },
+  {
+   "time": 1762917000,
+   "path": "/v2/radar/nowcast_mock_5",
+   "type": "past"
+  },
+  {
+   "time": 1762917600,
+   "path": "/v2/radar/nowcast_mock_6",
+   "type": "past"
+  },
+  {
+   "time": 1762918200,
+   "path": "/v2/radar/nowcast_mock_7",
+   "type": "past"
+  },
+  {
+   "time": 1762918800,
+   "path": "/v2/radar/nowcast_mock_8",
+   "type": "past"
+  },
+  {
+   "time": 1762919400,
+   "path": "/v2/radar/nowcast_mock_9",
+   "type": "past"
+  },
+  {
+   "time": 1762920000,
+   "path": "/v2/radar/nowcast_mock_10",
+   "type": "past"
+  },
+  {
+   "time": 1762920600,
+   "path": "/v2/radar/nowcast_mock_11",
+   "type": "past"
+  },
+  {
+   "time": 1762921200,
+   "path": "/v2/radar/nowcast_mock_12",
+   "type": "past"
+  },
+  {
+   "time": 1762921800,
+   "path": "/v2/radar/nowcast_mock_13",
+   "type": "nowcast"
+  },
+  {
+   "time": 1762922400,
+   "path": "/v2/radar/nowcast_mock_14",
+   "type": "nowcast"
+  },
+  {
+   "time": 1762923000,
+   "path": "/v2/radar/nowcast_mock_15",
+   "type": "nowcast"
+  }
+ ],
+ "attribution": "Radar © RainViewer"
+}
